@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-11-30 07:44 KST",
-  "date_label": "2026년 11월 30일 (월)",
+  "updated_at": "2026-12-01 08:06 KST",
+  "date_label": "2026년 12월 01일 (화)",
   "weather": {
-    "temp_now": 3.8,
-    "temp_max": 14.7,
-    "temp_min": 2.6,
-    "rain_prob": 4
+    "temp_now": 4.3,
+    "temp_max": 11.7,
+    "temp_min": 0.4,
+    "rain_prob": 0
   },
-  "summary": "좋은 아침입니다! 2026년 11월 30일 (월) 아침 브리핑입니다.\n\n🌤️ [날씨 및 옷차림]\n현재 기온은 3.8°C이며, 오늘 최저 2.6°C / 최고 14.7°C입니다. 아침 공기가 꽤 쌀쌀하니 보온이 잘 되는 겉옷을 꼭 챙기세요. 강수확률은 4%로 비 소식 없이 맑은 하루가 예상됩니다.\n\n📰 [분야별 오늘의 1면 헤드라인]\n• [글로벌주식] “구조대는 옵니다” 낙관한 대신증권…내년 증시 ‘상고하저’라는데 - 매일경제 마켓\n• [경제] “12월 코스피 탈탈 털릴 수도?”…젠슨 황 청문회·연준 금리 인상 주목 [잇슈 머니] - KBS 뉴스\n• [연예] 카리나에 韓 인터넷이 뒤집혔다! 파격 산타복에 '팬들 찍게 해달라'→밤새 커뮤는 '산타랠리' [Oh!쎈 이슈] - 조선일보\n• [스포츠] [AI그래픽] 29일 KOVO 광주 SOOP-도로공사전, '7연패 탈출'SOOP 창단 첫 승리 - 뉴스핌\n• [정치] 이 대통령 “지지율, 무심할 수 있겠나”…최민희·조희대 문제엔 “노 코멘트” - 한겨레",
+  "summary": "좋은 아침입니다! 2026년 12월 01일 (화) 아침 브리핑입니다.\n\n🌤️ [날씨 및 옷차림]\n현재 기온은 4.3°C이며, 오늘 최저 0.4°C / 최고 11.7°C입니다. 아침 공기가 꽤 쌀쌀하니 보온이 잘 되는 겉옷을 꼭 챙기세요. 강수확률은 0%로 비 소식 없이 맑은 하루가 예상됩니다.\n\n📰 [분야별 오늘의 1면 헤드라인]\n• [글로벌주식] [글로벌증시] 뉴욕증시, 기술주 강세에 상승…나스닥 1.4%↑ - 연합뉴스TV\n• [경제] 증안펀드 일단 10%만 납입…1조씩 추가 약정 땐 지주 CET1 부담 커진다 - 연합인포맥스\n• [연예] '제자 성폭행 혐의' 남경주, 1심서 징역 1년 6개월‥만장일치 유죄 - MBC 뉴스\n• [스포츠] [핌 포커스] SOOP, '선두 경쟁' 도로공사 상대로 창단 첫 승…여자부 순위 경쟁 변수 될까 - 뉴스핌\n• [정치] 마약범죄 전면전 범정부 전략회의 - 대한민국 청와대",
   "news_categories": [
     "글로벌주식",
     "경제",
@@ -18,112 +18,112 @@
   "news_by_category": {
     "글로벌주식": [
       {
-        "title": "“구조대는 옵니다” 낙관한 대신증권…내년 증시 ‘상고하저’라는데 - 매일경제 마켓",
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9qUFB4aHMxSnczanotaHhsenVEZjgxbGlnV3ZHOXpGQmQxSkx6WnQxSGhUWkNFcFRMLUZ6UmpZQ3pyNnFDUWRldkRpMnpfTUxPTXc?oc=5"
+        "title": "[글로벌증시] 뉴욕증시, 기술주 강세에 상승…나스닥 1.4%↑ - 연합뉴스TV",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1idGl6eWtMYzE5YlFsLVFDbVNFRlBrQTlvaWt3Wm9mdlJrY0Q1OGVBTU1DTG5xdXRoRE1tVEdpWVllcVFTM3VMTXg2Z241Zmp4cXhjaFVKa0dhZjd6aWs3aUlVVjZ4Zzg?oc=5"
       },
       {
-        "title": "프랑스 제친 K-뷰티, 전용 상장지수펀드로 미국 증시 입성 - 글로벌이코노믹",
-        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNnM5dlczUXJic3ZPS0lRVUFKWTgyUDdsbWZwT2RoWG16UWVBTncwc0hMSnJxbnQzQllaNFgyek5FSXRVUVc1Qk1kVnRnQmYtSHRMUU1rcGN1eWVRMGg1Z0pBeGgzZTZNUTN1QUg3bUdoaWY1cjZxTFpsZmdJZm4ydEJXMkwxU1Fi?oc=5"
+        "title": "[오늘의 글로벌마켓] 뉴욕증시, AI 관련주 강세 지속...나스닥 1.5%↑ - 오피니언뉴스",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBFaXJkMURBeUZFQU1pLTA0UHNKaEJhQjZ6cnBkYjllZjdBS1Bfc0VWd1FmemVKNzlHVEg2cFkzOVlQT0xacGVlLTNaNEc2NVlJQmZEdzRtd1RTUU4tVHdRdlFlam9YMlpwOUNtZXktRlVZZw?oc=5"
       },
       {
-        "title": "나스닥, 하루 23시간 거래 시대 추진…글로벌 투자자 접근성 확대 - 제민일보",
-        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBZVXRxTy1kQ1dVUXpfVVRlMGVnY29aSUNQRUVGbVA4OE1pTXFJbTFiVXF3ZDkwX09GcklrenlLdzBCQXRudVVxMWNZc1VXVTZBMlZBclhHZGkzZzAwS2Jja0lWTUtxdw?oc=5"
+        "title": "[시사플랫폼] “‘젠슨황 위크’ 결과에 글로벌 증시 영향…트리플 감소 현상은 지켜봐야” - KBS 뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5teWRvQVN2ejJjWm85bDhDUDZwaUJRSzRiaVlXaEU4LXpSZEwyQWR5S1lmc0hWZ0dsNFV6SXZqaEtqYWtMQWRZc3RtNFhfbnRvWDEzeWFXWk8tdUU?oc=5"
       },
       {
-        "title": "고용지표, 연준 매파 기조 누그러질까…AI 투자심리 가 젠슨 황 의회 증언[이번주 美 증시는] - 머니투데이 - 머니투데이",
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBfLWdOTU9WVHN2ajZfVkRpaVZIN2laYWllem1KV3RDMEs4b0c0b3BMalk3Yk5MZTR0RHlmMUlwcTcwMFA0d1ZyUFEtS2E0SElWOU5CeGF3ZGVqNW9US1dPYzRVejloNThhLWp3amJR0gFuQVVfeXFMUF8tZ05NT1ZUc3ZqNl9WRGlpVkg3aVphaWV6bUpXdEMwSzhvRzRvcExqWTdiTkxlNHREeWYxSXBxNzAwUDR3VnJQUS1LYTRISVY5TkJ4YXdkZWo1b1RLV09jNFV6OWg1OGEtandqYlE?oc=5"
+        "title": "글로벌 증시, AI주 반등에 3년 만에 최대 주간 상승...낙폭 절반 만회 - YTN",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE41QzZja0FFQ0xTLWJ3blJPbG9hU1IwZ050aF9GUWwybERDc1E0S1p1MGYyZnhMdDhJSlZCVldLOUZmdWNGV1Q4bHdFT3pyMUxYd3NrUk1CU1JhQUtCS1E?oc=5"
       },
       {
-        "title": "美 IT 내년 이익 41.8%↑…대신증권 \"3분기 배당주\" - 자본시장뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1sLUk4WEJyWlMzaXdpdW5EUS1RWG1nQ1VzS0taYkUyQ0ZjUVp0WE1XRW5GdVVOY1gzM1B5TFpVS05XZnVkNV9IUFhSWm9aY2RhUnJYM1ZITnBOYWlvY19MQkRTZUFtalE?oc=5"
+        "title": "글로벌 증시, AI주 반등세에 지난주 3년만에 최대 상승 - 연합뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9hYm5qS1dESHVUVGFYUUc3MXZyVzFIUS1rTWFKa1Q4Wmo3TW1kaGFOcnM1a3ZiSENoX2JsWnQ5azZLb2c1dTR6Mll1ZXhyLVdVTGVJbk5jZFhuOHZDS0NHbNIBYEFVX3lxTE9hYm5qS1dESHVUVGFYUUc3MXZyVzFIUS1rTWFKa1Q4Wmo3TW1kaGFOcnM1a3ZiSENoX2JsWnQ5azZLb2c1dTR6Mll1ZXhyLVdVTGVJbk5jZFhuOHZDS0NHbA?oc=5"
       }
     ],
     "경제": [
       {
-        "title": "“12월 코스피 탈탈 털릴 수도?”…젠슨 황 청문회·연준 금리 인상 주목 [잇슈 머니] - KBS 뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1nUzNCVGJCcUpIYkw3cHU0eGg3bmd0M2FSNTBNbEltYk9GMDctd29mVW5LYVZDcE9UaVVyMHhKd005dEJrcmdta0JHTENKRF9Wd3VpbjlZNkRLaURCczQ5akVxNjJadw?oc=5"
+        "title": "증안펀드 일단 10%만 납입…1조씩 추가 약정 땐 지주 CET1 부담 커진다 - 연합인포맥스",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5OTzFxNUhHVVY5SkxUdXdwMDQ1VURZcS1BYi1VOFNNbEpLWmFuYnZCamxnWWRIMG5sYWl5UWE1R095aFphd2F5M19wNUJHMzRDNzFCUkdnb29nNUJFN3ozZ0h0SE15OWxjVmV6UTVSWW4?oc=5"
       },
       {
-        "title": "李대통령 \"증안펀드, 웬만한 규모론 실효성 의문…시장 체질 개선 중요\" - 연합인포맥스",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1OSHpnZzY0VVl1OWRaS3RwdlU5Si1HNi1pR1JXMmxVQzgyM3FYeGtzYWtLajBSSlMtdHprMWtCbWZRRHdTN081aUFSWnZWTy10RlF6V2NLS0NzN21tYWY0eU9TSFRNMUowQm1uc01rRHA?oc=5"
+        "title": "코스피, 증안펀드 납입 소식에 6% 넘게 상승 마감...매수 사이드카 - YTN",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1SNjB2OVN0VU54R0RkamM5WkVobnpqZGpHRnVNZDA1RmFVTnV6VkZTU0Z1bG4xeWgwNGh0dng2bGlmTThaTzdOUXVFeDk3bHc4OTF3b2ZfTkZvZUs4SHc?oc=5"
       },
       {
-        "title": "이 대통령 “핵심지 집값 수십억씩 떨어져…폭락 대비 공공 매입 검토” - 한겨레",
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1lTlZtVFpsMFRkZTRoeXJaY29BZGttbVI5Y3ZubE1VcDZXREY4YWYyMVh2cVQ3RWN3ZlN2cG45eDlLWm9ndHdjOHB2NjdaNDZXYXZNX0tQckN5TDZxYV9qS0lEdUpGNEp2Wlc4?oc=5"
+        "title": "젠슨 황 청문회 앞둔 엔비디아, 칩 수출 위치추적 강화 방안 내놔 - KBS 뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE51NzZPOWZUaVdRRjB5dmNaMzJKWUxhcTRqMkE4aEh1YkpTdUgzN3NpZEpfcVlibEtBT0dkaEZNdXB1WU1GS0VPZHhRTkQ0R0FscFNoTnMyNmpTV1E?oc=5"
       },
       {
-        "title": "9440억원 다 주겠다는데…노소영은 왜 최태원의 제안을 거부했나 - 주간조선",
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBFUVRyMkl0T3hqMUZ6SkxSZi1RSGRhSDE1VjBxUjl6YjJuZUFlc0VkTjlGSWp4ZlVXYXZ6OGh6NWpwN1RvM2tVd0lfdmtNVG5kMlNzZDZkRU02blUyRzBOdEdmY3p2eWxRMnVz?oc=5"
+        "title": "아모데이, AI개발 ‘속도제한’ 도입…“차기모델 훈련도 연기” - KBS 뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE93OW5yaUt2Nk1VRnN4V0RBTVpZWDd0dmp5SzJuQVRDUXo5SFBJU2dQN0IzWUhIeFYzNDJsMm16WGhFVmk0X0phR0ZuU3c2dWxNZnNHeF9pVWtZVjA?oc=5"
       },
       {
-        "title": "'AI' 대신 'SI' 쓰자는 트럼프, 미 증권거래위 통해 기업 압박 - SBS 뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE14eDVLV3RVWlRBV2tOVmR5RjRDc0VQNkV1cFdmRWNidzQzdVlCSXRaS2pUbW1ybnJNVlk4cGtCTHlVWWtZZjIxQmhyN0VJTWNJaWZJTWwzUEI2eG9OTG1hTkFEanBVZGN0WVE?oc=5"
+        "title": "김민석 \"반도체 초과세수, 국민배당이나 K-보너스로 활용 검토해야\" - 머니투데이",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBTVUgxZEl6Z2wtNExwRkw4TWhUTVI3bFk1T0lpVmZhRnNhV1NuWHl3NXNoVlM3SlFjRFNXam5YTzlWUDdDOEtxRl9OVWxCQTJhY0d0cGFsUXBDbG41WEY0VlpWWTNOQ211cEd3WNIBckFVX3lxTFBpQVh4UDJ0OFcwLXlPWlh4ZFRIN1ViaFJ2cnRnMmZmVFR1UkFDanRfWTdGMzY1N2UwTk5NcUgzVDljUUFwSFJfcGt3SmNyN3lPTmRkMkV2N2xabUxqNmZSV2JkRUtndTVEQVI0Vy1mWUdaQQ?oc=5"
       }
     ],
     "연예": [
       {
-        "title": "카리나에 韓 인터넷이 뒤집혔다! 파격 산타복에 '팬들 찍게 해달라'→밤새 커뮤는 '산타랠리' [Oh!쎈 이슈] - 조선일보",
-        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxONDBLRnZUdjh3akNYVXItVFlLaGVPWWs2NmNBM1ZiaGtteTF6Ny1HWUdGZ3NyVzU1eXIyNXFjeEZucWxXWDRXRzkyQzhvSXdobUZWbW4wRHEwa1ZLbGpOeW5WOENvQlk3cmd2S3E4NWE5ZEZMSXREdk5aN0tBV1FMblppR19CZ1ZfOWc?oc=5"
+        "title": "'제자 성폭행 혐의' 남경주, 1심서 징역 1년 6개월‥만장일치 유죄 - MBC 뉴스",
+        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4tNUVLQ0VCVDY4c2hSRW42c0hmTndpWkYyRzlteTcwUC1nNW1vMWs2Z2hLanppX3d1cGlUalBrSWFPYk14bDdwZGpsckRvWEJLSjRuU1VaTWFqSktVQ1RvNU5yNUt6QWNQV0ZHcnZJeFN3SW5FSm9J0gF3QVVfeXFMTkRJbTk3NlhtYXROcWdXU3pQS0ZfLWF5NTBwNFBybGVhY2ZncFFNTGtYa3ktRWNaZFB0TEdYUnVlUzdtN0FDVUJ1NXhNRjVzdmh6eFdwRE5zMmFVRm1ZSHpLeUVsc0QwbWxIWFNwdWE5Q0VFSi1EY2M?oc=5"
       },
       {
-        "title": "'200억 기부' 김장훈, 전 재산 6300만원…결정사 매칭 '난색' - 머니투데이 - 머니투데이",
-        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZFdrVG9kWVNrZElXVjZQWmZObGpLYThDMlQxTEdzVjRIVEptUGJFOWxuMTdfS2tqRUZ4N2w5RXdpaHg2Vk9FalRIRVNWZXgtSll2U3BnVERwRnlwTkFBQXEtWk16a2ZQNG9LSDU1UmNHVzZIS3dCWkprcDd3MmlISNIBhgFBVV95cUxOdkdNSTgxaURDRk1tY3RDdnN0SEFOUDd5LUFuN25fSDIyTWczZGVlQzUtV1FhU2dmd2t0RFFXcTdDRnRCNGVSeEFCUXFaWUgyVllWdGUyYm1kcGlNQ1pnVzMwTHB2c253MWd5ZVlSbFJRYTRVMUtUcUFlYlFSUWtHbU0ycnl0dw?oc=5"
+        "title": "'재혼' 김병만 \"母가 전 여자친구에게 전화해 살려달라고\" - 조선일보",
+        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbUs0MnJDc2wwODJKWlg1dG9fb1ZlMlJ4eVFTMnNpZUxxNERnTHBXU05oeF9MQVpuMjJMdmEwQVdTaU8xWGxNVlloYnQtQmJncTAzeHMtVUZVcDdNc0x1c3BkYmFlZWhOaWgxc1NhSnNqWjVRNVdQalVBazk0SG5qMG9HcGY0bjVGX2kzYlN2UQ?oc=5"
       },
       {
-        "title": "클라라, 갑작스러운 허리 부상…휠체어 타고 \"걸을 수가 없어\" - 뉴스1",
-        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE02ZmJRakdiVE0xNExHS194YkFlaWo0YTk0dzVjQjJFd2tnZk1jeUNtWW02SGN0NFFLTG1adGtiLWI3UU00WmhIZ01wdS1ldGQtTVBXNHdwRW54S1cwWGN2YzdiLVo?oc=5"
+        "title": "에스파, 데뷔 6주년 기념 팬미팅 개최…멤버 모두 산타 걸로 변신 - 뉴스1",
+        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBza3NMZ0txYW9hVkNzSC1TYlRabV9YMXZxS3o5bmNDLXhjTUlaRmZXN20wbU13RW56X21wOG9sX3ZQNnM2YTBwdmVtTkNOT1RDVlZJM21ISklQSDRMUHdUeTJNVTY?oc=5"
       },
       {
-        "title": "정준하, 비싼 요거트 논란에 시애틀 본사 방문 \"양 늘리는 것으로 합의\" - 머니투데이 - 머니투데이",
-        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1RejJBNVRLWEhIU2U4UHptTDdHZkRtMHJiQTRqaTE0dFg0TzlqcGJCU0lRcEFmbGRReEZGeG9QQ1NhM3A3SjJISEVQdkVZbU1wOVBFdnhlX2p6YldyZV9IaUNpSExIOEowNGhHc0FWOHZ3R3fSAXhBVV95cUxNQk1Ic3dpY0liWlI4YWdmSENUWVowRWhXMk1ZcUdaQi1yTkI1WE92RWpvd0RDa2kxcXhnSDlnOXVjQ3A3ZjROZ0s4bjVtLXU5WWN5cnF1aDNRZElyN1lNMVBTVXp4VTZTdVlpRlJhcHAtdmNoTjhqUVE?oc=5"
+        "title": "안정환, 결국 PD 교체 언급…부부싸움에 제작진 철수 (계약결혼) - 스포츠동아",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9wT1VBdnNwR3pkRUFkajJWcnVNSUEyeWczWTY0RDJQREhVeThiazlTeERGdXY3UEZHTnJHVnFkVU9ZUGRoVzY0WVZiSFJBMFl4bXg0Ry1YLUh6RFJieXJEamFlbUowZmE3VVpGZ19R?oc=5"
       },
       {
-        "title": "‘사랑이 온다’ 하석진, 윤하빈 지키려 안희연에 ‘사흘 뒤 결혼’ 초스피드 청혼 - 스포츠경향",
-        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4wbHFtNzFoYVY2bXRrTm50OUlnYTRjcjRRVGF4dzR2andNQXgtalFvOFRYVE5YZjN6YTdLYXd2R09rMTIySzl2MXV6eFZjTG5hM1JleVVuRTZxVmxmanfSAWNBVV95cUxNb0kweTNZZDBPOFlPV0RLNVRES2JqelBpVnMwalBjZVQwUGsyWm9GNGl0dDZjQlRyQ2hiY1hydU1TRGRDZXB5a0IwdU5ZSnZkaUlUX2hDVWlSTEhlMkttLUhoX0E?oc=5"
+        "title": "김재중, 지상파 1위 AI 곡에 소신발언…“휴머노이드에 노벨상 줘야 하나” - 한겨레",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE83STJIRlBTZl85WEhMRDlsaHBxcm5rY19rclY1MWtNRnZJU3ZGaEU3Zm4xbWpMNHlMeEI4MnF4ekUwWFRhQWlmZkdYWFRvX0d4YW8zSlJNMlZmYVMxbWpHMklmR3dRTUYzOG9HUFNxV2xDdw?oc=5"
       }
     ],
     "스포츠": [
       {
-        "title": "[AI그래픽] 29일 KOVO 광주 SOOP-도로공사전, '7연패 탈출'SOOP 창단 첫 승리 - 뉴스핌",
-        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBXYlNfUlhBUXVWeWg0Y0dpeEFtcWZfRm51RnEwVGlkUTNocUIzdzUtRGdST0VfYy12VVR2WUNoVm9vWE1GYUZ1d0U5enVkV25sV2lOdG0wSWpJRFZ3?oc=5"
+        "title": "[핌 포커스] SOOP, '선두 경쟁' 도로공사 상대로 창단 첫 승…여자부 순위 경쟁 변수 될까 - 뉴스핌",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBFeVFSOUs4RW1uSjJmRkNSUHBoRnNLTk1sUF8zdTI5UUV3b0duaWhvWXZWV0swbE5VZWt5b1JPSVJueG5fUGNILUpXRkVvanhkY2xvcWI5dGZBUnRm?oc=5"
       },
       {
-        "title": "손흥민은 '멀티골' 캐리했는데...메시 이어 레반도프스키도 2연패 충격 탈락! \"MLS 마지막 경기였을 것\" 결별설까지 제기 - 머니투데이 - 머니투데이",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE95RGdSNEppX3FEeGxrdVA0N3lUTkRzQUIyOTFVQWxlVVF0NHNhZ1hQajkwcmZwdTdoazI5NUNIOEhaR09hUDM3YmFtMlZFMmNFWXdmRFZHLXNFQlNYbF9NWUpDMW1tVmJQTHfSAW9BVV95cUxQdnRkcUlJWVhlSC0xT3lFZlFZUmRkVGY0cF9SaWhWMWN6cVUwRm9DVDJVRFlTQ0xVTldhaUpKcEV5dFprLWZINE1tS25YUHRxX29QUEVMOVFBNGozNkpBRzRETXA3V0JtWDlHaVZsclE?oc=5"
+        "title": "“만리장성이 또또또또 무너졌다고?!”···아시아 농구 판 뒤집혔나? 중국 농구, 사상 첫 4연패 ‘충격’ - 경향신문",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1PQmplOVNGbmoxaGExOGdpWHdPckUwS1JHOFYzc01HYklBbWpOczJwTXhOQ202U3dKZzlyMGVrMlZmQnNfNlFBWURhTEtzSzNpbUlZaHJtWVNGZ9IBX0FVX3lxTE1OZFdXcUw0clFUM1ZhWDlKNGxSSkdJaUM0S0ZaWjAtSmdzMDJ6VGpCYU9US0NLcGVFNHEtTDVtT3J1WGMzTV92Y09VNVJlVEJnWkxQajZUejN2ZUZvQXJr?oc=5"
       },
       {
-        "title": "'미쳤다' 야구 선수야, 예능인이야...'우산 아저씨' 조건희 퍼포먼스 MVP, 호빵맨 이재원 2등 \"너무 낭만 있었다\" [오!쎈 잠실] - 조선일보",
-        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOcG9VNzFTRXZKUHdiSjdPMmZjd0FrTjJoY0xkcVdEa0hudFJCMEhzOUk5aHR6TGwyLUJrY2U3aHF4LUlZM0t4WFpxLW1kdFhZRHI4Qi13VE4wZUVmX2hxVEhScUx6REJrXzQzYmx5RTNaeGpTdURxSlhfMGp2b09hYzY0bw?oc=5"
+        "title": "'16년 만 포수 신인왕' 허인서, 다음 목표는 GG…\"받으면 실감 안 날 것\" - 뉴스1",
+        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1qWC00bVEyZTFqRGpLc2tGaUxiMFVnZE5zSF9UTS1iVmZWSzFXYWJBQW5saU1fa3lBNnltLVRCUmtDb0N4SlZ5MExrS1hUelA1bU4wRnM0TQ?oc=5"
       },
       {
-        "title": "서울시, 다자녀 가족 100가구 프로배구 경기 무료 초청 - 연합뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBIZVNNM2JDamRMRmJkTFMtMXhReUZyRTdIMU9DMmc0V2VoMmFYQzU0MGxuNExZdjREVEJFbTVGZ0FwcHVwTi1waUdaemJfR1otUlp6Z0ZfRGZjOWfSAWBBVV95cUxNM2puRzZ0dEhzNk5odXZKdXVUZGhJZnIzMlNPSzRQQk5Xanh5bHptbWF1WW1IaVlLQlhNYWpHQWJYMFJGQ19DNVJxamtKZzJvNjU4QWVnQ2pQb2xtZUcxbm0?oc=5"
+        "title": "'존재감 없다→완벽 부활' 손흥민, MLS 공식 '180도 돌변' 극찬 세례 우수수... \"LAFC 위기에서 구했다\" - 머니투데이",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5TQy1Cc3R4N0h0eFdoYUxSbkc4SVVnZUk5OEoyZ1ZlMlJkaFJ0TV9KcHV6SHVfZEIzZHBpV3g3NnVxMmVEUUFBbzUxWWZVSUtaSTRiYm1GZVlkalNpUjVLc3FfQUFCVmdreGfSAW9BVV95cUxOTkNpa3ZabktoenJpREtpSFdSME0wNU1QYmNnaGVzUTl1Yy0tYjRoTHhLSmliVC1tQ3ZsMjN2WVAyTzl1bHJkYktfTUFrOW1WX3dJZVhaMW9Oc0JydWJMeXBRUkU1ZGdMSHpZcjAwd2s?oc=5"
       },
       {
-        "title": "대구FC, K리그2 4위로 정규리그 마감…화성FC와 준PO - 경북일보",
-        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5jVnUxak1aVUk4YWVGYTVJUnA1QWs2TWNrbm1UdkVkYTZ5aWl1M2RYSTZLank2SWlEVVBoZlo2amlQb0JUUkxEaUJnZU56Tk5GbmZ5YlZEWm5aY3AxLWFaM2FWU3RLVHFDdHJWUC1udw?oc=5"
+        "title": "울산 HD 대 전북 현대 순위·통계·라인업 (11월 29일): 승률 41%/27%/32% 경기 전 분석 및 해설 | K리그1 - 懂球帝",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5iSEZNRl9vOUlqWWlHYmV0WnFoVXVnOTJzQ3BmemNxV2VMaXQzQ2pJcmo5dk9XSHF1RkVWSnVtSlJua0JrZjdFWWVnak1uOUM5MEdBOVB3?oc=5"
       }
     ],
     "정치": [
       {
-        "title": "이 대통령 “지지율, 무심할 수 있겠나”…최민희·조희대 문제엔 “노 코멘트” - 한겨레",
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1BZlkwQXlIb05LVUtVdGZncEZQaklrMjNXaURRNExTWUpfRHc1UnhUaDdBQXZhYVR1aklfZjlCYUtFZmlKaWo0M1QyUHFpU0xMMGZuOHlCcVdBRlc3UmdFcElkdUlJNXVBTzVr?oc=5"
+        "title": "마약범죄 전면전 범정부 전략회의 - 대한민국 청와대",
+        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAwTG5EVGctN3dmdGI0eExHdldOZ1RMNE5Ba3NKZmhQSVRaNU9qUy1hRjNPdjVvMUZXb0Utanp0Tm01cjdRaEpkZzVnN3EyRElULWxZTldkRFluM0Ytek1YYV9kTQ?oc=5"
       },
       {
-        "title": "이 대통령 \"부동산 고평가…핵심지 놀라울 정도로 떨어져\" - 연합뉴스TV",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA0amtKdEdsQkRidVVqRXJlNE9NbFBkUVBfeGwzcFo3UUZxZk52Xzl5WmFadzk1QlF6N0psM1FRNGF0SUR3WV9Rc0EzbEpiNHF1U2w3eXc0QTlNS0VqblIwblFpYTU0OVU?oc=5"
+        "title": "이 대통령, '조작기소' 특검에 이임성 변호사 임명 - YTN",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1wTFE1dWxyb0ZSSEgzU1hjckViYTZ0dTFsSFozWlkyM3Y2cl93YmdhNm13R2dpQmc0cXhOZUliX1ROZnZnMjRhZWdaanNfZk91MEV0VjJPY3ZJY0o4Znc?oc=5"
       },
       {
-        "title": "이 대통령 \"강원, AI 산업 선도하는 핵심 거점으로 도약할 것\" - 대한민국 정책브리핑",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5lemtyYzdES0w0YV9QV0ZHRnNoZkZFRUxkcGVQN2NxVHQzbjdCME94WWQzZUZiQmlMNUFCbnNhUDI4dnFEWk9Hc25EMmwtTEdza1hSU1hIdElqYXVkNFN6UHM1NFUxejEzYU9Meg?oc=5"
+        "title": "[오늘의 국회일정](1일·화) - 연합뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8zMlNDY0NILVhxWFpFU0NqX3NZaHE5OHMtbGpBOTh2MHhSMGZjVWdZS19zQjBjTkxldjRVMUsyWERVWkFlcVJONHV5YmpPdnNCaHFTaGxGWXZIYlnSAWBBVV95cUxNSXdOSFpZX1RqWnBFcWFJSjFWLTlaZEtzNFYxNGt4QkVpd042ek1WRWpjUWtIT2UyRFB2VGZaeFNSRklDT1RmSzFyS0JlMzNSTkxGcnZURjhlWjIzT0VfcDI?oc=5"
       },
       {
-        "title": "[오늘의 국회일정](30일·월) - 연합뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBfM29BbjRrVUJpdEEtaGJ1ZHR2VXBfQ0tJTGhrVmdoMXI3ODRLWGZFLXhDTDNvT2VqMlBjN3M4elA3Nm5GNldTX2FLSWp1ckRZSDNRMllzUDNsejjSAWBBVV95cUxOVnZwTlZwUnl6ekFDejgxckd2Q1RmSlRLZVI1QlRtUkltV0twbXBtSVctV2pFTzlPaFprRE5XQ2J5cE16UmppSTZxN3NYbkR5eGtNWmlfX3pqLWxwZzM2SDU?oc=5"
+        "title": "이 대통령, 강릉 산불 총력 대응 지시…\"헬기 적기 투입 준비\" - 연합뉴스TV",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4wd0tfQ0NmZ0wxTkRERjhTcC1mMkRoZkFENWtRTWZjVkpRNF9nbDUxeHpmZllNV2J5ZnpkSWtwRWl3OEVYeG1qelhJVnlyNEhkVHQwMW9hQ243elQtejFWZW1ScnhSSUU?oc=5"
       },
       {
-        "title": "20년 된 등산화 밑창 떨어진 李대통령, 골프 실력 묻자 \"난 100돌이\" - 주간조선",
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9XVEplVzc5R3N3X0RhMzhsbkpXX01zQmFvdDNjWkItTGQybzRzM2Zqei00djZvTzRRNG14aTRJNHcxamMwVkROZ3dzWjlGb3RodnpRS3lYOHZnb3N1SlUtc1BPeDhDeGwxdVRN?oc=5"
+        "title": "이 대통령 \"마약 제로 대한민국 위해 전 부처가 한몸처럼 대응해야\" - 대한민국 정책브리핑",
+        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObDhNNzRRbEpwb2JJdjdoZUFrVHRpU3haTS05b2Y2Vm5HakF5UlJ1UG1QMl84b0wzODQ1NWxpTll2MTZEeW5wbDB5Tk9mUVd4UjdTLVFwb1Q1bE1UUzE3ZVlFSjNDd1ZYY0I5S21EZEs3cTNKX25qNVE2RFd0UlhTZGFEdkVhX2ZYZkE?oc=5"
       }
     ]
   }
