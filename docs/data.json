@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-01 08:06 KST",
-  "date_label": "2026년 12월 01일 (화)",
+  "updated_at": "2026-12-02 08:40 KST",
+  "date_label": "2026년 12월 02일 (수)",
   "weather": {
-    "temp_now": 4.3,
-    "temp_max": 11.7,
-    "temp_min": 0.4,
-    "rain_prob": 0
+    "temp_now": 1.2,
+    "temp_max": 11.5,
+    "temp_min": -0.2,
+    "rain_prob": 55
   },
-  "summary": "좋은 아침입니다! 2026년 12월 01일 (화) 아침 브리핑입니다.\n\n🌤️ [날씨 및 옷차림]\n현재 기온은 4.3°C이며, 오늘 최저 0.4°C / 최고 11.7°C입니다. 아침 공기가 꽤 쌀쌀하니 보온이 잘 되는 겉옷을 꼭 챙기세요. 강수확률은 0%로 비 소식 없이 맑은 하루가 예상됩니다.\n\n📰 [분야별 오늘의 1면 헤드라인]\n• [글로벌주식] [글로벌증시] 뉴욕증시, 기술주 강세에 상승…나스닥 1.4%↑ - 연합뉴스TV\n• [경제] 증안펀드 일단 10%만 납입…1조씩 추가 약정 땐 지주 CET1 부담 커진다 - 연합인포맥스\n• [연예] '제자 성폭행 혐의' 남경주, 1심서 징역 1년 6개월‥만장일치 유죄 - MBC 뉴스\n• [스포츠] [핌 포커스] SOOP, '선두 경쟁' 도로공사 상대로 창단 첫 승…여자부 순위 경쟁 변수 될까 - 뉴스핌\n• [정치] 마약범죄 전면전 범정부 전략회의 - 대한민국 청와대",
+  "summary": "좋은 아침입니다! 2026년 12월 02일 (수) 아침 브리핑입니다.\n\n🌤️ [날씨 및 옷차림]\n현재 기온은 1.2°C이며, 오늘 최저 -0.2°C / 최고 11.5°C입니다. 아침 공기가 꽤 쌀쌀하니 보온이 잘 되는 겉옷을 꼭 챙기세요. 오늘 강수확률이 55%로 예보되어 있으니 우산을 챙기세요.\n\n📰 [분야별 오늘의 1면 헤드라인]\n• [글로벌주식] [글로벌증시] 뉴욕증시, 일제히 상승 마감…AI 반도체주 반등 - 연합뉴스TV\n• [경제] [속보] 워런 버핏 96세로 별세…60년 가치투자의 전설 - 한국경제\n• [연예] '가능한 사랑' 뉴욕비평가협회서 2관왕…전도연 여우주연상 - KBS 뉴스\n• [스포츠] [핌in삼산] '중앙 싸움 완패' 현대건설 강성형 감독 \"정호영·킨델란 공격 굉장히 위력적\" - 뉴스핌\n• [정치] 이 대통령 \"국가는 언제 어디서든 국민 생명·안전 지켜야\" - 대한민국 정책브리핑",
   "news_categories": [
     "글로벌주식",
     "경제",
@@ -18,112 +18,112 @@
   "news_by_category": {
     "글로벌주식": [
       {
-        "title": "[글로벌증시] 뉴욕증시, 기술주 강세에 상승…나스닥 1.4%↑ - 연합뉴스TV",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1idGl6eWtMYzE5YlFsLVFDbVNFRlBrQTlvaWt3Wm9mdlJrY0Q1OGVBTU1DTG5xdXRoRE1tVEdpWVllcVFTM3VMTXg2Z241Zmp4cXhjaFVKa0dhZjd6aWs3aUlVVjZ4Zzg?oc=5"
+        "title": "[글로벌증시] 뉴욕증시, 일제히 상승 마감…AI 반도체주 반등 - 연합뉴스TV",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1oWXhIQW5RNjdjcnRXa3lmZ3BSaG4yLUROSTFGMVZnMDJyLXF1bVNoNEtLMjNVZlhNV01LbllfVmFxbHV1aV9LekprLTRBQXkyOTJqbXZlYzhEZ200N0djdC1KMWxzd2c?oc=5"
       },
       {
-        "title": "[오늘의 글로벌마켓] 뉴욕증시, AI 관련주 강세 지속...나스닥 1.5%↑ - 오피니언뉴스",
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBFaXJkMURBeUZFQU1pLTA0UHNKaEJhQjZ6cnBkYjllZjdBS1Bfc0VWd1FmemVKNzlHVEg2cFkzOVlQT0xacGVlLTNaNEc2NVlJQmZEdzRtd1RTUU4tVHdRdlFlam9YMlpwOUNtZXktRlVZZw?oc=5"
+        "title": "[오늘의 글로벌마켓] 뉴욕증시, AI주 상승세 지속...3대지수 일제히 강세 - 오피니언뉴스",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBYNHBYa0g5YjhVWU16eFNYajBwa0drOFkzeDJwSU1EWFJ3Tng5enBqRWJqcUdUWE9RWEVYOXE0aU1namdscFFDNGhETjB4V2xvNVJ4VGF0M1ZtZzJXcmhnM0xWSFF1S0ZBTTVGRkU2SDl6UQ?oc=5"
       },
       {
-        "title": "[시사플랫폼] “‘젠슨황 위크’ 결과에 글로벌 증시 영향…트리플 감소 현상은 지켜봐야” - KBS 뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5teWRvQVN2ejJjWm85bDhDUDZwaUJRSzRiaVlXaEU4LXpSZEwyQWR5S1lmc0hWZ0dsNFV6SXZqaEtqYWtMQWRZc3RtNFhfbnRvWDEzeWFXWk8tdUU?oc=5"
+        "title": "AI주 반등에 나스닥100 1.7%↑…美 국채금리 5% 돌파 [월가 업&다운] - 한국경제",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBrdVM0cEs2OWpBbk9LRnpWY3hXbUc4OTFLaTZDTlZ0N3RIaU9zMmg5TVFtRE9UZVlIelBac0pLLVhJazVhdzcxb2l6NVgxaVhkbkU1amxmeWVSUQ?oc=5"
       },
       {
-        "title": "글로벌 증시, AI주 반등에 3년 만에 최대 주간 상승...낙폭 절반 만회 - YTN",
-        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE41QzZja0FFQ0xTLWJ3blJPbG9hU1IwZ050aF9GUWwybERDc1E0S1p1MGYyZnhMdDhJSlZCVldLOUZmdWNGV1Q4bHdFT3pyMUxYd3NrUk1CU1JhQUtCS1E?oc=5"
+        "title": "글로벌 증시 12월 첫 거래일 반등…AI 투자심리 회복세 - 제민일보",
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0wY3ZMbnBBbWI4OWdtRk9BWjlVZFpqay1tQUM1aWQ5QVR3OVRjaUdQVWRXMzNacS10cjRBS25DbERpcEk1ODQwQ3lnZTFPLXNPZUdaSHJPMEtzOF9xd0V0NGQ4Y0g2QQ?oc=5"
       },
       {
-        "title": "글로벌 증시, AI주 반등세에 지난주 3년만에 최대 상승 - 연합뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9hYm5qS1dESHVUVGFYUUc3MXZyVzFIUS1rTWFKa1Q4Wmo3TW1kaGFOcnM1a3ZiSENoX2JsWnQ5azZLb2c1dTR6Mll1ZXhyLVdVTGVJbk5jZFhuOHZDS0NHbNIBYEFVX3lxTE9hYm5qS1dESHVUVGFYUUc3MXZyVzFIUS1rTWFKa1Q4Wmo3TW1kaGFOcnM1a3ZiSENoX2JsWnQ5azZLb2c1dTR6Mll1ZXhyLVdVTGVJbk5jZFhuOHZDS0NHbA?oc=5"
+        "title": "뉴욕증시, AI·반도체주 강세에 동반 상승…나스닥 1.31%↑ - 산경투데이",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE52NnlfeW9jUExVTGtGWGVRU3d3UmExRFpZSmt6VVU3UUhiaVIxVHcwMF9xNTZoVFhYd0h0clp0bU5ocXZ4eksxM3hXd01fQzZJZDJVb1pZZkwyQ3NFYjlMcDdfX1RvTlBEcU43NUkzeHTSAXRBVV95cUxQdlgySURFS0JOMGNaWWs1UHBncjRqdjcydVViYlNXVklseWNNY1JGSE5PU3A5dW5vbENfZTNzOUttV1VxT2toNzRTTmQ1dEgyTW1tT0tabG1fUHJjR1VHU0ZsV2xFUUdBQ2pvT1hOaE5YNG5vRw?oc=5"
       }
     ],
     "경제": [
       {
-        "title": "증안펀드 일단 10%만 납입…1조씩 추가 약정 땐 지주 CET1 부담 커진다 - 연합인포맥스",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5OTzFxNUhHVVY5SkxUdXdwMDQ1VURZcS1BYi1VOFNNbEpLWmFuYnZCamxnWWRIMG5sYWl5UWE1R095aFphd2F5M19wNUJHMzRDNzFCUkdnb29nNUJFN3ozZ0h0SE15OWxjVmV6UTVSWW4?oc=5"
+        "title": "[속보] 워런 버핏 96세로 별세…60년 가치투자의 전설 - 한국경제",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE83UXJnU3BRdmVHSDJUWG9iNC1lb3EtazZvaUJVZEhTMloxb2JsNzJSUWVYbFhtX1ZjdzVWNC1NS1B3ZUZSSm9ZUk9fUklmc0h3V3lmTVE0TWdZQQ?oc=5"
       },
       {
-        "title": "코스피, 증안펀드 납입 소식에 6% 넘게 상승 마감...매수 사이드카 - YTN",
-        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1SNjB2OVN0VU54R0RkamM5WkVobnpqZGpHRnVNZDA1RmFVTnV6VkZTU0Z1bG4xeWgwNGh0dng2bGlmTThaTzdOUXVFeDk3bHc4OTF3b2ZfTkZvZUs4SHc?oc=5"
+        "title": "김민석, '국민배당' 거듭 제기‥\"반도체 초과세수에 국민 기여\" - MBC 뉴스",
+        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8wUHNuNHE1YTJEM19ndG9ndjZzM25fVVVvdi16OVJEY2hXYkZoRXp2OHlnQk9BdEFJTXBjMkVkVWZLWGxOWVEyaE5vUTQ5dmpqblpZd1hmNTZwOXVHUFY0VDZTcGhKUl9GZFdvNm1zZ3RNS2hPOWdoWNIBeEFVX3lxTE5YcmlKMlQtQnpYZGtUaUNnY0FpUFl1dEUwY25aaHNvV3lBYkM0TGdvQ085NGlTUDRZMmJfa19UblJ1b2FYaE1EWklyWkZnWHdEUkc5NnhOZHN5R3pKTkwxTUJmZ2dabFdZazN4UnVDZnVDcGd0U2o1LQ?oc=5"
       },
       {
-        "title": "젠슨 황 청문회 앞둔 엔비디아, 칩 수출 위치추적 강화 방안 내놔 - KBS 뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE51NzZPOWZUaVdRRjB5dmNaMzJKWUxhcTRqMkE4aEh1YkpTdUgzN3NpZEpfcVlibEtBT0dkaEZNdXB1WU1GS0VPZHhRTkQ0R0FscFNoTnMyNmpTV1E?oc=5"
+        "title": "트럼프 “관세 없인 미국 웃음거리…예상보다 효과 좋아” - KBS 뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBaUDlPa0tydjVpWmFuVmlNVnRQVk9GNkVUTmxVMk9OWFQtZ25sZl9yc2laUERYTnVzOGpxUEoxLVNYS2tIX0xrLUpBYWdfVVUyYlFNaFY0ZmM5dWs?oc=5"
       },
       {
-        "title": "아모데이, AI개발 ‘속도제한’ 도입…“차기모델 훈련도 연기” - KBS 뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE93OW5yaUt2Nk1VRnN4V0RBTVpZWDd0dmp5SzJuQVRDUXo5SFBJU2dQN0IzWUhIeFYzNDJsMm16WGhFVmk0X0phR0ZuU3c2dWxNZnNHeF9pVWtZVjA?oc=5"
+        "title": "젠슨 황, 美 의회 출석…취재진 플래시 세례 속 비공개 증언 돌입 - 연합인포맥스",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4xNGNoQ2xsY0x5VFV3Y21xWTZzX08wbExLUkY2Q2xoek92NktBUmxOY0NQcjZheV9CWHRQWENhWTlseVlPYmdTZFVURHM1MkN1d2Y3Tnc3Skh3X3dDeS1IWDdIeUJwWnliaXhhbTNlZ1M?oc=5"
       },
       {
-        "title": "김민석 \"반도체 초과세수, 국민배당이나 K-보너스로 활용 검토해야\" - 머니투데이",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBTVUgxZEl6Z2wtNExwRkw4TWhUTVI3bFk1T0lpVmZhRnNhV1NuWHl3NXNoVlM3SlFjRFNXam5YTzlWUDdDOEtxRl9OVWxCQTJhY0d0cGFsUXBDbG41WEY0VlpWWTNOQ211cEd3WNIBckFVX3lxTFBpQVh4UDJ0OFcwLXlPWlh4ZFRIN1ViaFJ2cnRnMmZmVFR1UkFDanRfWTdGMzY1N2UwTk5NcUgzVDljUUFwSFJfcGt3SmNyN3lPTmRkMkV2N2xabUxqNmZSV2JkRUtndTVEQVI0Vy1mWUdaQQ?oc=5"
+        "title": "美 10월 구인 774만건으로 예상 상회…해고 2년4개월來 최소(상보) - 연합인포맥스",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1sOHAyaXRFQTEzUTdza2NVV2pwY0FIQ2NMLVBFTkhXdGlhek03Tk84cV9RQkxRSG1MWm9hdVhMWlZrMEg4ZzJTamowWGlTaHA2cmdCTjRQb2tSNmdCOG85ZFRNNS1NMC1QWE40a08wSlk?oc=5"
       }
     ],
     "연예": [
       {
-        "title": "'제자 성폭행 혐의' 남경주, 1심서 징역 1년 6개월‥만장일치 유죄 - MBC 뉴스",
-        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4tNUVLQ0VCVDY4c2hSRW42c0hmTndpWkYyRzlteTcwUC1nNW1vMWs2Z2hLanppX3d1cGlUalBrSWFPYk14bDdwZGpsckRvWEJLSjRuU1VaTWFqSktVQ1RvNU5yNUt6QWNQV0ZHcnZJeFN3SW5FSm9J0gF3QVVfeXFMTkRJbTk3NlhtYXROcWdXU3pQS0ZfLWF5NTBwNFBybGVhY2ZncFFNTGtYa3ktRWNaZFB0TEdYUnVlUzdtN0FDVUJ1NXhNRjVzdmh6eFdwRE5zMmFVRm1ZSHpLeUVsc0QwbWxIWFNwdWE5Q0VFSi1EY2M?oc=5"
+        "title": "'가능한 사랑' 뉴욕비평가협회서 2관왕…전도연 여우주연상 - KBS 뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5RT0VPOWxTcFN4bjdBNVNSaDJuUVZkaFFIN2JLZldfUFpQZ3g0R3lCb2NMQXNYOW1rekJMOC1FUHJFZi1rRzh6WDJ1WFktRUlKRnd3OEtZR0wxSVU?oc=5"
       },
       {
-        "title": "'재혼' 김병만 \"母가 전 여자친구에게 전화해 살려달라고\" - 조선일보",
-        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbUs0MnJDc2wwODJKWlg1dG9fb1ZlMlJ4eVFTMnNpZUxxNERnTHBXU05oeF9MQVpuMjJMdmEwQVdTaU8xWGxNVlloYnQtQmJncTAzeHMtVUZVcDdNc0x1c3BkYmFlZWhOaWgxc1NhSnNqWjVRNVdQalVBazk0SG5qMG9HcGY0bjVGX2kzYlN2UQ?oc=5"
+        "title": "AI 노래 음악방송 1위에 \"특정 음원 제외 못 해‥합리적 기준 고민할 것\" - MBC 뉴스",
+        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAzNnVMZUhTVEtVejN2RENsZDBleHpVNkp1WXpWaWpNUGN3bXJwRVk5ckwySzg1MllVMlJrSUJEQ2tLekRSNUc3bXZMVC1mSF9VSjNoODhNNW1KdlpVTEp1LXdyVVRXTURfN3FKMGlWdW0xX3ZyZFZJ0gF3QVVfeXFMTWVnU2dFRjNuTUlHX2tsYXJzdlZMMU54cHRabDNMam1hSk82dDlMOS1HbU01V3FaRzFzbktha3ZxcVFFZ19jZUVrTnVma0VqdWMtYXhEeUlEcVlVUms1S3VXVEd6V3FnbkF1N0otUFJZTHpGdGJFa1k?oc=5"
       },
       {
-        "title": "에스파, 데뷔 6주년 기념 팬미팅 개최…멤버 모두 산타 걸로 변신 - 뉴스1",
-        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBza3NMZ0txYW9hVkNzSC1TYlRabV9YMXZxS3o5bmNDLXhjTUlaRmZXN20wbU13RW56X21wOG9sX3ZQNnM2YTBwdmVtTkNOT1RDVlZJM21ISklQSDRMUHdUeTJNVTY?oc=5"
+        "title": "6·25전쟁 참전했던 ‘오스카 2관왕’ 명배우…마이클 케인 별세 - 경기일보",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE15enNFQkxNa2RQelFVY3A2cWI4Tm1aLW5VZFBST28tWDNJOU4yanJsQzZjWVlqZ1Q4cVFnbXRSZy1mc1pWbWliNW90Zkl2dXFyVVFLRXkxeER4N2c?oc=5"
       },
       {
-        "title": "안정환, 결국 PD 교체 언급…부부싸움에 제작진 철수 (계약결혼) - 스포츠동아",
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9wT1VBdnNwR3pkRUFkajJWcnVNSUEyeWczWTY0RDJQREhVeThiazlTeERGdXY3UEZHTnJHVnFkVU9ZUGRoVzY0WVZiSFJBMFl4bXg0Ry1YLUh6RFJieXJEamFlbUowZmE3VVpGZ19R?oc=5"
+        "title": "'제자 성폭행' 남경주 선처 탄원서 냈던 유준상·송승환 사과 - 연합뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBfVHlHSDVnLTVwc3RGZ1hVcFI2ODBUa3RLZzhCR2F1aWdtNmJzMk5UekxEOWpDb0xYdElsdmpnSzdWbV9sX3p3NkR6aXc4cU0xOXNKZXd4Q2lTNGvSAWBBVV95cUxOaGg4Nkk1akljRzh4N3FIQmFxU1ZYd3daMGNtMFJqdUZkZVF2MU9uSkJyd3MySEUtc25VSFhQOFgxQ0pQUjByU0VxdTRCS0oyYzk4cFJaT2IzMnpyRm1FRGk?oc=5"
       },
       {
-        "title": "김재중, 지상파 1위 AI 곡에 소신발언…“휴머노이드에 노벨상 줘야 하나” - 한겨레",
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE83STJIRlBTZl85WEhMRDlsaHBxcm5rY19rclY1MWtNRnZJU3ZGaEU3Zm4xbWpMNHlMeEI4MnF4ekUwWFRhQWlmZkdYWFRvX0d4YW8zSlJNMlZmYVMxbWpHMklmR3dRTUYzOG9HUFNxV2xDdw?oc=5"
+        "title": "김혜수도 조진웅 논란 의식? '두번째 시그널' 이제훈과 투샷 홍보 [핫피플] - 조선일보",
+        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORkptNVJRTzZzX1JJSEdyLUNzdk5ESmlWZGNEeVhiMVppdFgzY0k1RzZXMTR4clFUSFVxQlhfRmNiYnhEQXhGTWZTSG5lRy1GUTNjVFQ0cmFhWEpmRmtmanJXc3ZqY1VvYkdILWlUTUxMQ1M4V3VkUDhxZmxMY0NnZ3ZlU0hMV0YwLUI2YUhBWQ?oc=5"
       }
     ],
     "스포츠": [
       {
-        "title": "[핌 포커스] SOOP, '선두 경쟁' 도로공사 상대로 창단 첫 승…여자부 순위 경쟁 변수 될까 - 뉴스핌",
-        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBFeVFSOUs4RW1uSjJmRkNSUHBoRnNLTk1sUF8zdTI5UUV3b0duaWhvWXZWV0swbE5VZWt5b1JPSVJueG5fUGNILUpXRkVvanhkY2xvcWI5dGZBUnRm?oc=5"
+        "title": "[핌in삼산] '중앙 싸움 완패' 현대건설 강성형 감독 \"정호영·킨델란 공격 굉장히 위력적\" - 뉴스핌",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ac2NpSUd5Qml3eWpOaG9QSGdoalBsS2R4Q2dnVjU5RVV0YjQ0ZXFfdWdndzRUYXkzeVRBRF9iOFlpUl9OV0xiMS1wbUlZbjUxdXZtM1k0SUxHR3Y2?oc=5"
       },
       {
-        "title": "“만리장성이 또또또또 무너졌다고?!”···아시아 농구 판 뒤집혔나? 중국 농구, 사상 첫 4연패 ‘충격’ - 경향신문",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1PQmplOVNGbmoxaGExOGdpWHdPckUwS1JHOFYzc01HYklBbWpOczJwTXhOQ202U3dKZzlyMGVrMlZmQnNfNlFBWURhTEtzSzNpbUlZaHJtWVNGZ9IBX0FVX3lxTE1OZFdXcUw0clFUM1ZhWDlKNGxSSkdJaUM0S0ZaWjAtSmdzMDJ6VGpCYU9US0NLcGVFNHEtTDVtT3J1WGMzTV92Y09VNVJlVEJnWkxQajZUejN2ZUZvQXJr?oc=5"
+        "title": "U-17 축구대표팀, 월드컵 32강전서 일본에 0 대 3 완패 - MBC 뉴스",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9KUkU3Y1Zyc1dEVWhMNG1SNGlBWHVqbUhfWTJyMUtRUHg3NUtfc0lTY2RVTHBNS1Q0Z2FaMFU1V0hCWUdNYVdDZmFBeHI4UWo2Z3pRRmhmN0FBT2hybzMyT0xDd3o1ZldPM1VTTDdYTHJRN0MzdFHSAXZBVV95cUxQSFRmOUlXZlZKdFQzQl9aTmgxMnBIVkoteEhVb3BZRVQya0l5MkhqMnBQT05xeGhGOUR3VnUwYTlSRFFzOTB1Qll1VFBERFM4Sm5PQ0FwMFZtWWVOZFhaeG90TGxNNDd5Z3Z0ZlBoczVOU2xmWGRn?oc=5"
       },
       {
-        "title": "'16년 만 포수 신인왕' 허인서, 다음 목표는 GG…\"받으면 실감 안 날 것\" - 뉴스1",
-        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1qWC00bVEyZTFqRGpLc2tGaUxiMFVnZE5zSF9UTS1iVmZWSzFXYWJBQW5saU1fa3lBNnltLVRCUmtDb0N4SlZ5MExrS1hUelA1bU4wRnM0TQ?oc=5"
+        "title": "뉴스START 12월 02일 06:50 ~ 07:40 - YTN",
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBTNzBRTjN0UzQ0dDc5U1lacFBaM3M4U09zYUJNb2dkMGkxUFRrb2hQVW5hckhLcUM1T2RUVEF1NHpnclc0emFhRzVhR0RmQkxqSm1jZjROU0dXTDFfd2hhTFlhWVlCdw?oc=5"
       },
       {
-        "title": "'존재감 없다→완벽 부활' 손흥민, MLS 공식 '180도 돌변' 극찬 세례 우수수... \"LAFC 위기에서 구했다\" - 머니투데이",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5TQy1Cc3R4N0h0eFdoYUxSbkc4SVVnZUk5OEoyZ1ZlMlJkaFJ0TV9KcHV6SHVfZEIzZHBpV3g3NnVxMmVEUUFBbzUxWWZVSUtaSTRiYm1GZVlkalNpUjVLc3FfQUFCVmdreGfSAW9BVV95cUxOTkNpa3ZabktoenJpREtpSFdSME0wNU1QYmNnaGVzUTl1Yy0tYjRoTHhLSmliVC1tQ3ZsMjN2WVAyTzl1bHJkYktfTUFrOW1WX3dJZVhaMW9Oc0JydWJMeXBRUkU1ZGdMSHpZcjAwd2s?oc=5"
+        "title": "모레노 감독 유임 가닥…축구협회, 긴급 이사회서 거취 논의 - 뉴스1",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5oVks5akpvOUNrLVVyUzVuaVVEQ3NrNm5SS2dzdzFFOGhybkFxOHhMOU93THl0RWNKZDg4NWU4Y25MbUp4SDNmRkViY0QweWM1OXVLaA?oc=5"
       },
       {
-        "title": "울산 HD 대 전북 현대 순위·통계·라인업 (11월 29일): 승률 41%/27%/32% 경기 전 분석 및 해설 | K리그1 - 懂球帝",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5iSEZNRl9vOUlqWWlHYmV0WnFoVXVnOTJzQ3BmemNxV2VMaXQzQ2pJcmo5dk9XSHF1RkVWSnVtSlJua0JrZjdFWWVnak1uOUM5MEdBOVB3?oc=5"
+        "title": "노시환, MLB 진출 무산…한화서 11년 307억 계약 발효 - 연합뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1TWUpnZElXYWRKZ1BvMTgxbTVlM0xGblVncXlaTVUyMERZWkxlQTNldUJGQkRtNVc1SDdkWDlCU1FDRTZ2OGdRZWotUWNOS2RIMkVqc1FpdGl3RlHSAWBBVV95cUxQSHcwYVBTYjdiaGdMbS1BMXl6YjNPMzlrX3RoV1ZFbjQyVUdGZ01PdFcyZFVSWnAwLU4wYnA4MmtkZXV4a0p0bV9BUm8yOHEzZTk3VkVLYmx3RkcxQmYwRHQ?oc=5"
       }
     ],
     "정치": [
       {
-        "title": "마약범죄 전면전 범정부 전략회의 - 대한민국 청와대",
-        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAwTG5EVGctN3dmdGI0eExHdldOZ1RMNE5Ba3NKZmhQSVRaNU9qUy1hRjNPdjVvMUZXb0Utanp0Tm01cjdRaEpkZzVnN3EyRElULWxZTldkRFluM0Ytek1YYV9kTQ?oc=5"
+        "title": "이 대통령 \"국가는 언제 어디서든 국민 생명·안전 지켜야\" - 대한민국 정책브리핑",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5HcGtVQnF0VGxxcmZmMTY4MnU2Q0IxaXJzcE90ZDNEbkFlTVN2aVhUODhhX3pfcGVoNGljb3A1T3J5ZWNBbGZwU3N4RUt1X1ZrR0hsT1lrZ3FpUERJbjdkUlNkYXlNejJjeDNpXw?oc=5"
       },
       {
-        "title": "이 대통령, '조작기소' 특검에 이임성 변호사 임명 - YTN",
-        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1wTFE1dWxyb0ZSSEgzU1hjckViYTZ0dTFsSFozWlkyM3Y2cl93YmdhNm13R2dpQmc0cXhOZUliX1ROZnZnMjRhZWdaanNfZk91MEV0VjJPY3ZJY0o4Znc?oc=5"
+        "title": "정쟁 소재 전락한 '비상계엄'...한 발짝도 못 나간 국회 2년 - YTN",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9MSE5LSVU3aWgzTWpfaWdPa3NpbUVyWHZBLUJFcnI0enBieVN0MkRuUkh5dklvM1dwNi1FWm56S1lpZFFnNHV3eHpzMUM5MEFUaFdtWjBjemIwek9ObVE?oc=5"
       },
       {
-        "title": "[오늘의 국회일정](1일·화) - 연합뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8zMlNDY0NILVhxWFpFU0NqX3NZaHE5OHMtbGpBOTh2MHhSMGZjVWdZS19zQjBjTkxldjRVMUsyWERVWkFlcVJONHV5YmpPdnNCaHFTaGxGWXZIYlnSAWBBVV95cUxNSXdOSFpZX1RqWnBFcWFJSjFWLTlaZEtzNFYxNGt4QkVpd042ek1WRWpjUWtIT2UyRFB2VGZaeFNSRklDT1RmSzFyS0JlMzNSTkxGcnZURjhlWjIzT0VfcDI?oc=5"
+        "title": "공소취소에 맹목적인 李대통령의 문제 - 법률신문",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5yVTJtU3hyTHpLbUo3VWZOYmNrblo2VzVrY3BPeHUzOVhpNzFQbHdRZDB6bDNaZnhzWEJ4LUJMckFEV1NrWWZBb1hnaS16YWlpZHJ6b3ZZRkNvMGk5MHJUek1ZSERILW0wQWtMLVl30gFyQVVfeXFMTTRjbUpFTnEwbENrZmNPYzROSHFpcDNLVkRObkh4WHl5d2xkOGh6cy1LX3ZRYVE4UVl3eXY1dzJ6VlVCaUU0UElzOHVqM0pTMjBDMG1Sd294U3p3R29xVVc3VTRFeERIOXMtREhoTGp6UzBB?oc=5"
       },
       {
-        "title": "이 대통령, 강릉 산불 총력 대응 지시…\"헬기 적기 투입 준비\" - 연합뉴스TV",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4wd0tfQ0NmZ0wxTkRERjhTcC1mMkRoZkFENWtRTWZjVkpRNF9nbDUxeHpmZllNV2J5ZnpkSWtwRWl3OEVYeG1qelhJVnlyNEhkVHQwMW9hQ243elQtejFWZW1ScnhSSUU?oc=5"
+        "title": "이 대통령, 민생대전환위원장에 우원식 지명 - 연합뉴스TV",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA5em5ZSDQ2STNzamVPVEg1c2xud3JrM3NzcENqMml4eVBMQ0x1UlljVHBNQTdIQlJoYXFpZUdtbHRoWEUxaHQyV1RhZVhYTDRid0dHUDZFQmJoMjlYLWd2QXdsLXBHMTQ?oc=5"
       },
       {
-        "title": "이 대통령 \"마약 제로 대한민국 위해 전 부처가 한몸처럼 대응해야\" - 대한민국 정책브리핑",
-        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObDhNNzRRbEpwb2JJdjdoZUFrVHRpU3haTS05b2Y2Vm5HakF5UlJ1UG1QMl84b0wzODQ1NWxpTll2MTZEeW5wbDB5Tk9mUVd4UjdTLVFwb1Q1bE1UUzE3ZVlFSjNDd1ZYY0I5S21EZEs3cTNKX25qNVE2RFd0UlhTZGFEdkVhX2ZYZkE?oc=5"
+        "title": "[오늘의 국회일정](2일·수) - 연합뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4zT0trTjJxNHlQeGs0UDk4bkRGbm1uVTktUWtpcnJ1clVrdXdUMHhGdzFVVHlaVUM5S0VnQklIR2lDbEJHQ0YtamlNQUgyU0MyX29YZnZEeEVvUm_SAWBBVV95cUxQV3hhRVlraTRXY1R3RWhSd2R1THlxN0UtMzNwNjdFWXhLN1BwRmV2WE5NSnJJOGNGX0dHUWhuYU9BdHM3dDkxaGktZm43eXhaeEFrQlFhZWcxZElqN2FBZnc?oc=5"
       }
     ]
   }
