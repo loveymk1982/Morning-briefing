@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-06 07:43 KST",
-  "date_label": "2026년 12월 06일 (일)",
+  "updated_at": "2026-12-07 07:43 KST",
+  "date_label": "2026년 12월 07일 (월)",
   "weather": {
-    "temp_now": 9.2,
-    "temp_max": 11.1,
-    "temp_min": 9.0,
-    "rain_prob": 94
+    "temp_now": 10.2,
+    "temp_max": 12.4,
+    "temp_min": 7.5,
+    "rain_prob": 100
   },
-  "summary": "좋은 아침입니다! 2026년 12월 06일 (일) 아침 브리핑입니다.\n\n🌤️ [날씨 및 옷차림]\n현재 기온은 9.2°C이며, 오늘 최저 9.0°C / 최고 11.1°C입니다. 활동하기 쾌적한 기온이 예상됩니다. 오늘 강수확률이 94%로 예보되어 있으니 우산을 챙기세요.\n\n📰 [분야별 오늘의 1면 헤드라인]\n• [글로벌주식] 낮에도 미국 주식 사고판다…나스닥 하루 23시간 열기로 - 한겨레\n• [경제] 젠슨 황 감싸다 역풍…공화당서도 ‘트럼프 탄핵’ 가능성 - JTBC\n• [연예] 현직 변호사, 남경주 재판서 탄원서 낭독에 “매우 기괴…이기적” - 문화일보\n• [스포츠] \"승격? 미션 컴플리트, 목표? K리그1 100-100 우승!\" 대구의 왕 세징야의 포부 [현장 인터뷰] - 머니투데이\n• [정치] [최연혁 교수의 정치분석] ③말과 권력: 78년 한국 국회 담론의 궤적 - 4편 - 뉴스핌",
+  "summary": "좋은 아침입니다! 2026년 12월 07일 (월) 아침 브리핑입니다.\n\n🌤️ [날씨 및 옷차림]\n현재 기온은 10.2°C이며, 오늘 최저 7.5°C / 최고 12.4°C입니다. 활동하기 쾌적한 기온이 예상됩니다. 오늘 강수확률이 100%로 예보되어 있으니 우산을 챙기세요.\n\n📰 [분야별 오늘의 1면 헤드라인]\n• [글로벌주식] 오늘부터 미국 증시 하루 23시간 거래…서학개미 뭐가 달라지나 - 더스쿠프\n• [경제] 트럼프, 대문자로 \"미 금리 너무 높은 건 연준 잘못…대폭 인하해야\" - JTBC\n• [연예] 공개되자마자 사라지더니…강민경, 3번 재업로드 끝 '송혜교 브이로그 2탄' 전격 공개 ('걍밍경') - 조선일보\n• [스포츠] 프로야구 삼성, FA 투수 원태인과 4년 총액 195억원에 계약 - 연합뉴스\n• [정치] [오늘의 국회일정](7일·월) - 연합뉴스",
   "news_categories": [
     "글로벌주식",
     "경제",
@@ -18,112 +18,112 @@
   "news_by_category": {
     "글로벌주식": [
       {
-        "title": "낮에도 미국 주식 사고판다…나스닥 하루 23시간 열기로 - 한겨레",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9BNGxvOU4tanA2OHljNjk3VThFNktyRk42X3phZXJCdklLY3VuQk1IYkh5YzVyNHVXX3RCNFg3dEhXdlFXcjhIcFA2Y3NUVUVDUUdhaGxsSm9PRDQ3RWRZU054eXhpWHc?oc=5"
+        "title": "오늘부터 미국 증시 하루 23시간 거래…서학개미 뭐가 달라지나 - 더스쿠프",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9rRmY2SmNIcjhRaVdGY3dqd0MzZFB6WmsxZ0J6SDd1VWpoeGJYa00ya2FNMkN5ZWlaNjVTVnFQU3BVbFBDN3Z2R0J4cUFGb21TaU9lOERiR3E0LTBUSTl2YXRJeG9aNk5Eb1FISVF3?oc=5"
       },
       {
-        "title": "미국 증시 '23시간 거래' 개막, 증권가 수수료 경쟁 대신 '거래 편의성'으로 승부 - 비즈니스포스트",
-        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4zUFFJNGNhLXFHbzgxT1lJSjRQcXVKYldUZmxIZVYyei16akFKNy1zSFZ4OHFIVGx5emhsMmh1cDF4SDdwcmg2TG1FT290S19ncTBiSGszYnpIRThwMjJMRF9EaGM1bl9YWXhKa19XNUhIOGs?oc=5"
+        "title": "[뉴욕증시 주간전망] 연준, 25bp 금리 인상 유력...글로벌 증시 '슈퍼 위크' 돌입 - 글로벌이코노믹",
+        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPd1dXOHRIVUVrRjM4WWI0TFNWMW5xWTAxbkRKLVNFbGQxTDdWMExKeFNXdzdZb1BTYmpGN1Fja3VfYldPenM2d2ZTck5VQ1pPXzl4YWVaYXp1a0JWRWI3SzJCVzRwQTVQRldOQ2pXQzF5d0ViWGRDMXFzTGZfMTc0YjRVY3c?oc=5"
       },
       {
-        "title": "이번주부터 '나스닥 23시간 거래' 개시…서학개미 영향은 - 연합뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBKNU43YU5XR3RiOVBHaUdfa2VWX3ExNjdUY1M0Tzc4OVo3enlqUHNQclduLVpkM2lQdldhNVFac1ZFVnhnTFhlOHpvTW1nTlNLQjl4V3MxM012MzTSAWBBVV95cUxNU0FCanZCMTc0bFZQUWxYaVdyb0RTaHVwS3lVSURMcU9mMzlrYnp6N3Vqb2oyTm5JbDRvTzJ4a2FsZVZXdmNYcnlxX0VYbGpqNTV4bVNETUFkNVlyZGZLano?oc=5"
+        "title": "美 증시 오늘부터 23시간 거래…서학개미 '머니무브' 가속화할까 - 주간조선",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8tRFVaZUVNaWZsRERYV2pEMGlEWDVBOWdnb3VXT192Sk8tSktFN0lrWUxXc2ZmdFVpQ2lYOFY0QVQ0ZVFHcWg2ZnRLUTh4S3pfQ1JzcDNHZWhTVEFrVGxQbHhoQklrSk53Y09r?oc=5"
       },
       {
-        "title": "美 증시, 하루 23시간 거래…7일부터 한국 낮에도 나스닥 거래 - 조선일보",
-        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZmJVUnVDVldwMi1za3hjUXRxVkJiVnF4bWdJTDdjM0lHeHhkNDliVm5VRTRXQ1UxUjdoM0V4NjNuNEloWkNCVUlRTXFkRjIyMEN1cURQa1ZsakdRbVpmWlVQV2d5QTgzMmdKUDNqMjhpLUdkeHhHZXdxTHV2Q3UyLVRhVjBWd2RkcmlMYnhB?oc=5"
+        "title": "美나스닥, 하루 23시간 거래…서학개미 자금 이동 빨라지나 - 뉴시안",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9YYmF0bXhONUZfazVUNWo5SlJZdnZpdDdpb0h0VHpXOEJVSHY2TVctcGJ6Y0Rma0RYZ2k4S0JibGlaYnZ1SUxwbTZvcU82Z1VyRGRlbWotS1E5VmJ1cC1XUmtsX2xuTEViR2xkLQ?oc=5"
       },
       {
-        "title": "미국 증시, 6일부터 야간거래 도입…하루 23시간 거래 - 연합뉴스TV",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE80SjJUcnRFb0Z1RzAwQnJkbUF4bFZuZ0xEVVFmX2ZoVmcwLUdENXJRZ1hEdloyQWc5Q0lGdzFlS0M2aE9BTFctejlaSjZ2enZSSUdNOU54SkZYX1VDa3doOGtickVvbWM?oc=5"
+        "title": "미국 증시 하루 23시간 거래 시대 열린다…한인 투자자들 주의할 점은 > 시애틀 뉴스/핫이슈 - SeattleN",
+        "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE42NzI3NHAxcmZicUJzWGtuWnNENGdLS1hua1BoRTFmMUFndmYtY2VUclJrNEZTUVBET0lDVDA3TTlWbkVfWTIyUHp3?oc=5"
       }
     ],
     "경제": [
       {
-        "title": "젠슨 황 감싸다 역풍…공화당서도 ‘트럼프 탄핵’ 가능성 - JTBC",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA2VWNMSkhpVFprdmxLbUh3aXhnRlNEd3V3XzUzSlZudG5KNnJfM1FxMTh2enVhdU5PTzJRV0ZNdUtrUll0bVk4aGRqVHg1SHd0MTVXaQ?oc=5"
+        "title": "트럼프, 대문자로 \"미 금리 너무 높은 건 연준 잘못…대폭 인하해야\" - JTBC",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBMa1Mwc1NVVEFXTXpRVnFSLV91RWhKakJyUldiMGFDcHpWWS1vUklXaG1NUjV0REhkVzZVQmlWVG1mT1dNSVNZQXc2Y2JwcDZaNDJmLQ?oc=5"
       },
       {
-        "title": "트럼프 또 압박…“미국에 공장 안 지으면 300% 관세” - KBS 뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1Nd1R3NFA3M0ZfOXh4S2V2a1RTckcwNmFCeHRqTmFpT3UzWW9SSXp4bHhXOGoyQ1hOTk1JWjdoRFUxVS04QjRpYlhQOGs2cXNJRVN1SlFPY0lJXzg?oc=5"
+        "title": "암호체계 무력화 우려 비트코인 급락…‘AI 사이버 혼란’ 경고 - KBS 뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBZLWVRZExTMHF6RHlET09idkJISUtVSktuekdPZWRnRS1sZ2UwcnBlalhzTWY3Yi04VW5nUGJFZHJGRzNvbFY0YWNvTUx1WnZMN2NZaFh5bldocFZKVmdBdEtYMVdQdw?oc=5"
       },
       {
-        "title": "비트코인 4만 달러선까지 급락‥양자 공포에 한 달 만에 반토막 - MBC 뉴스",
-        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBoaWpyVURFbUFLUnd5VXg2SmY1WWdzLVV3SGIxTkRCN0ZsMUdiNEJqams1QjlwX0FvVmhyYy1abnRaSlB6RVVRNFA4N0VoeVV3UDF4V3FybENJeHBES1lpRGRoclFhQVRTV015eEJiOElSa2NW0gF0QVVfeXFMT2dhTVAwbjBKOC1fMjYtM2o0VzNCWGZwdjZiTUxPdlpBekc3X2xQR1ZLMktQdXo2N2Ytd0dURWZDN3VFUW10WjZBODR2THRGQnJRc0QybDlucjV5RWtRelhkN2g3alhKQVpjSEh6NFE0bGhXMlI?oc=5"
+        "title": "지난주 롤러코스터 증시, 이번주 전망은?...미 FOMC 주목 - YTN",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE95d3J4dl9PaUhORldVeUNlZ0NDTVZhMXJFTTR2LUxOeVh5RVI0TkpVbjJqTUdoQ1NKQVNvMHdDb3JjT05BUWxuNmwyTTFVdW93T0dDaGdlMHh3TFQtTkE?oc=5"
       },
       {
-        "title": "이민주 소장, '버핏 인터뷰한 기자가 잊지 못하는 것' 화제.. 단 하루만에 조회수 26만회 - 더밸류뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBHbTdyREVxb0xIVkowemFlZS1IMHlzNUlVVzMxTW1URFFVQUZFNEIyZ2RzMkdpeDZGWXhKTjJSUkdvNUROalF6RXpMZG9waXRCMlhKdw?oc=5"
+        "title": "[기자수첩]'성긴 그물' 된 주가 누르기 방지법 - 머니투데이",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAtOHRtN19YWmx4OVZIWnFsUFRTaHhBNXVxWTVSRVFrWVV5eHpEdmtTTVB3dFNXM3BvVWdaS0lrRnA0NUE0dElQdHZQMVhFaDhaTUlpWENnZUV0OVZSRGlBT0l3NkI5alRN0gFuQVVfeXFMTUNGTFcwUFU3LTNiUlBRRUpOMnNNQkxpSUxPNGFZV2VaVndIeXZUblpGY0RjdWZ4N0w0M25rcDJHNThONGR5T2VSSlhrdHBXWUNhU2ZTRkdpVS1fek8xRGg2cjZySkFLTklzTzFnZXc?oc=5"
       },
       {
-        "title": "‘스시자로’ 원정 열풍에…일본 당뇨 환자들 ‘약 부족’ 우려 - 한겨레",
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBFTlM4TGs2bkREN3R0T0NhM3lhbDZXVTJIWm5Xb1VRY0FWcm5LNHItM3k0QXd2SmF6bl9SRGV0YW04U2tEN25scDd1TzV3X0N0bzRXSW9HcUMtai1OOGFTWU9FR1I2LVUxMHc4SUF4bzROZw?oc=5"
+        "title": "3분기 자산운용회사 당기순이익, 직전 분기 대비 93% 줄어‥\"투자 손익 급감 영향\" - MBC 뉴스",
+        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4xRjJNWkNQTThOd1pPM3Q5VVVxaVJxbk5LcEMyVHpRT3VwdlBzSnRoZEhuWlpfYnNiVDJHOXMxS2hXZFBQNXhhRFZSaGhnb1Z1NlEzWkRwT1EyU1BRdmMtVzRXR3RGTHlMRFN5TzV4Mm0yXzQ10gF0QVVfeXFMUFhqQ2Q0WHc5XzZ4NHZxMy1kd1JZSjJpU0RLRGVfenZ0dnFnT0xFclVkWEYyeVlfQ2JIcEp6NDdSZmhacXB6MXZ3bGRmRVJWdWdLRHB6N1lraGNfaWVtMlVSTE1rcFAwcmFfN3pNM09mbjVkbVg?oc=5"
       }
     ],
     "연예": [
       {
-        "title": "현직 변호사, 남경주 재판서 탄원서 낭독에 “매우 기괴…이기적” - 문화일보",
-        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE81dlNOSE9JY2RhMDdJdDd0SW85UHBNdVM0UzZiTXJYRVpSbUp5X1NnMk9ZZVdOX3d3MXU2THR4SzhMSnNnTktBMDV1UjEzYmdQ?oc=5"
+        "title": "공개되자마자 사라지더니…강민경, 3번 재업로드 끝 '송혜교 브이로그 2탄' 전격 공개 ('걍밍경') - 조선일보",
+        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVzRzWGdwZVUzUkxodXhKYlF6Zy1JSjBBbmZXY3ZMdmxWbV9keXU3aFN1eDFHS0JXM2lLXy1oLURySEpHQ1phMUFaU3hOTm9lNUgtWXdoOFZqWHNkU1RWaDBkS0x5MWpMNHNrQ3d4M3E4MGt2YW5mZXQzcnZnTlFudjFPOHByYUtneXZ4MFIwSQ?oc=5"
       },
       {
-        "title": "[오늘의 운세] 2026년 12월 6일 오행별 행운의 컬러 - 한국경제",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBvYVVFZmo4RWhMUWpDQXpQT1NJQmhwRXJ2eG9oaDNRbjZ4Vjh0dFhHeTUyZUl3VjZBODJtYmNlRE5kR3FxbGxsdzM5am9vTVFUYnNGUzd4bDIwZw?oc=5"
+        "title": "‘사랑이 온다’ 안희연, 子 빼앗기자 환청까지… 친부모 앞 무릎까지 꿇고 빌었다 - 스포츠경향",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8zX0kzaEt0cVRnSW9lOVdvVmhWU29WOFo3cWl5NGx6RjJvX05wcjh1eVpzajJWSEEzMUNyX0ZnM21GR25XXzJPdXZUclhuSy14MXBSTWRPd1JvQUlNc0HSAWNBVV95cUxPMW00dkZZdk5rV2JJaUFzTEVSNEY4Zm9PRDcybDFfVkJjc0VfeFdQS29DUHM2bS12TDNibENiV0UyVExiTkRGS1ZIdG9VS1VERGx2a2s2ay05VjZIUXZONkIzRnc?oc=5"
       },
       {
-        "title": "‘가능한 사랑’, 오스카로 성큼…크리틱스 초이스 3개 부문 후보 - 한겨레",
-        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9ZWl9WT3V3MmstOEMtYXVPQVRuS2xRRG5xaTl0UXFmOUdUNjVpRDlSeE45VTItbUxjSVl2V212RXlfS29HamhiMnFEX0s0cnVXNWVvbDZIWmFwbDdMUEFFblh1Q20?oc=5"
+        "title": "[잇슈 컬처] ‘제자 성폭행 혐의’ 남경주, 항소심 간다…탄원 철회도 이어져 - KBS 뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA0WFFsbmVYVDNSUUZpSFVMaEVNdHNfY3A4Wk5TcGJDRXJsSHo0aDVyTFhXTS1CV2ItUm50Nkh5ckhRc081aEswekJTRmJyMnNWbzNTVDVQdEZ3aEwwREZPaEpuREttQQ?oc=5"
       },
       {
-        "title": "요리·메이크업 이어 외모·운명까지…벽 허무는 서바이벌 예능 - 연합뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE00b1RIem5RV05mNTJVMEdGVFBMdEkzczlTSXo1SFI0T0xhVnVHOGZaaTlvb2E4YWRabDNzOVdLLVhGQkJTRVFydXBWTmFYM3Y5YzM0aURhdGhzRVHSAWBBVV95cUxOUzJ5TGFRb0wtdHg1RTkweFZvYnl6Y3hEb0NVbmgyWmtwUmpZcTBac3ItbEVSWDZ4V08xMEZWU3dwMDA1T3ZxSElBSnl5MzZIdHAtQjNHMm16VG9pUGduX0I?oc=5"
+        "title": "’머무르’ 1위 파장 속…유튜브 “완전 AI 음악, 구독 수익 제외“ - 연합뉴스TV",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5Gc1BSU2NRdkQ4MGtEaXdmTkRxOHJvVHczWWFsM1A2OXF6X2xwUGhIVktqTklCNU5PcGlnSFRGMkVPMUpjOS1XclJBandXaGFKV2tNUVo3Q1Z3QmxzZW9JZVp4Wk1aQm8?oc=5"
       },
       {
-        "title": "‘사랑이 온다’ 안희연, 친부모 악랄한 거짓말에 무너졌다…눈물로 子 떠나보내 - 스포츠경향",
-        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1pNE4wUUxjTk42MGl1aTlveHQtTUk0c1dtQUpGYWNtOXZMd2szcFZHbWVBLW5IRDZFa3JrT2VUZFVnR3VqQnNfVHdfTjNDcWtpcEx5TnlDX0dVV2JQTkHSAWNBVV95cUxPeEgxQVp1LVl0cnNGWjh6aS1naThqWjI2UFRZVDQ3RjZuNkg1UVNWaW1fQV9CN2hWaFhQTkpYREVUUFVkQzhJOE9DeFRrX0pfUmh1bmpuMkZ5cU9IUG5qREVzVDA?oc=5"
+        "title": "지예은·바타, '꿀 뚝뚝' 웨딩화보 공개…\"가장 따뜻한 12월\" - 머니투데이",
+        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9ONm5MZmluQ0JrR1QzaVZMWlI3WkhHWXkxVGNSM0RXWkNIY09mSUNwUUltNDhad016TTN4Snh2SHYzc18zNE1kQ3Z6NEJCZHRwZXM3THh6UldsTjl1d1FGb0ZJdGJNSkh3NWlFcnN6bmF0d3fSAXhBVV95cUxPQjZBZGFDTWlROHlreUlDWmwxWHV0eWdRbVJuWTBYakpMT0lheHp2MlA5ZHd6R0I2aDZMRUVnQTYxS29UMzdnMHdTQ216enZQNnhHOGRxZmhOVll2Zktna2FpNW9BSUZSMERsbVR6NzhNYU9iUzB3Mm0?oc=5"
       }
     ],
     "스포츠": [
       {
-        "title": "\"승격? 미션 컴플리트, 목표? K리그1 100-100 우승!\" 대구의 왕 세징야의 포부 [현장 인터뷰] - 머니투데이",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE55THFvbGM3dlEwVTNTam9qX0tIbG9UOHFNSnVzODZDRmsxdjlyRHc2QjhvVS00SGM4VlItS01KZmZYQ3Y3NzRQSURKOFprcV9uR0xaaGZ2aVRQeXFjVlExWlIwU3NwQ29Za2fSAW9BVV95cUxOSGV4VE9KQkdLZTVtTWdyOXYtUEpVb1NUMGltanR3Y2ZDZ1FNd2F3NTQ0YTNhdFZmTjFFQWlMNmFpTHJSMGg4RVZnMUxZUEhBVlB6bThnazJtZ0p4WHpoU1RWbG5sckdsbXVtNjFNS1U?oc=5"
+        "title": "프로야구 삼성, FA 투수 원태인과 4년 총액 195억원에 계약 - 연합뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE15R2NTdUJUWEh2ajNfOWV3Rm85aURDU2NHUDNEVXhKMzhTdlRtNzNfVmtLbmhIMDY1NHpoS2dpUUlsYVpjSFZtV2p1cktZUnRoM1RWSDZFRXE1TE3SAWBBVV95cUxOcEhoZGZZaFZKRWRvcnlycnAtUjM0OFZKRFJWSERZNmh0MW9kYndSUWs1cFFGYjh6a0NhZ2dBRVBCN2ItT0hMZWdYTFNybHoyR2FZMFlGS3RvakNhTEItbkM?oc=5"
       },
       {
-        "title": "'푸른 피 그 자체' 원태인, 삼성 남는다→류현진 넘어 투수 최고 대우 예약 - 조선일보",
-        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNMHAwbl83ZFU5bWVmMXZiS0xYcF8tRzdrN2Zic1BURktPS0dOOFYxYXNZT0pzaHc0a2E0TW5ZUVNSRzRVcTNLYVdJN3Q0WVRwM1dhdlJnOWxyVVI2MlVXR3dFRERYUVZ4Nkt6ODhWNDA0V0JJOV9oak5rYlZ3STczd1JUOA?oc=5"
+        "title": "황선홍 감독의 대전, 울산 꺾고 2년 연속 K리그1 2위 - 한겨레",
+        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1aNmRnMU9kRlB1N1M5dDJMOXVPLXlNRmFiWVZJSm94ZWhHcDJKYjdwYjBwYzhfTHgwY0h4V1BKVlZnRGJzRUNqY1E1bnZmNFZzdUtQMlFjVlNTX2dIeWtXTGg3MFc?oc=5"
       },
       {
-        "title": "축구협회 독립성 강조한 FIFA…“회장 선거는 내년 상반기 이내” - KBS 뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9LU3U3VFVkMWZkaGxyWE5mTFp0UWNfZWFPRnI5WUtTOWFubzNxbUh2UmxqdXUxMldwTlo4RUxtZ3NsdzdnMlk5NFdNZ3dyTk01ZlBjUkVkVVN1bjJFOUtSN2c1YlJ6dw?oc=5"
+        "title": "득점왕 야고＋도움왕 이동경…K리그1 울산, 13년 만에 동시 배출 - 연합뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8yOFBMLVdLeWRCNy1QSThRQ2U2aGNDMy1nSGhlb3RaT2UyM0dSdVQ2ZWFDaEVmWmtSYmlIUXlpXzdZOTQ2WWJndWROYmYzMnlBNE1mVVRLYUJJM0XSAWBBVV95cUxOUjhfZ3FXblEtN1dUR3RnWlp3QUxTTFpDeXdiMTVBM1oyX2ctUXN6TlgtVVNXSGFkX2J0UGVnX2tjN1RjSjh5eG1lMXhxbUhpSGd3Ync0QnlZa3NHM2F4ODM?oc=5"
       },
       {
-        "title": "‘구자욱 충격’ 아직인데…페덱까지 작별, 원태인은 어디로 - JTBC",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5tVnc1NEJYeGYtRjZOd19kZUdSRmhzQ2dJRS00VjVMdDQ2RXhxXzZGN3FCLUJZVVQ4WVZibUllZV8yeThwdk9ycTFKNjBlUXpwZTFVTg?oc=5"
+        "title": "대구 승격 이끈 세징야 “K리그1 우승 도전” - 경향신문",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5MM29jSkI1RE5La2ExdXFudzJmeWEyLW51ZU41VnRKRHVFVG8xNGs4ank0ZEtvanBSRmo2SDFLLTJCVTg1V1o5ejQ1OUIwU0JFWXVON2I0U3QwZ9IBX0FVX3lxTFBCWUV4NFZKbldHV0VFaGo0Yzg2NnBJRE1COV9CS1lKdmhCaE12S1pPTGQ0bUJzWkFtekVYb2hUMV9BSHYwZXZjWkNPUXFzZHpHUmRmVS1xbHhSeFF6MnFV?oc=5"
       },
       {
-        "title": "폭풍 오열 삼린이들 \"돈 모아 구자욱 삼촌 데려오자\" - 연합뉴스TV",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB1c2x0ZllfRTBlQWxSaFZvTVZYS0s5UlhxT3B3YmNPdVVicXpiOXUxVFRqY08xZ0Z1SWtSS3l3SzA2a1U3NnZJNE5ma29WdnhWTmdHdUVfVTFlZk5veV9VUWZRTFJIWlE?oc=5"
+        "title": "구자욱 308억 파격, 그런데 노시환 307억도 사실 SSG가 만든 거라고? - 조선일보",
+        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOSFVkMTJvakpSSVBQYmxLbmcwNFE4Q1liMWJJT0JZV2JYTlBqdG9ZQVpCcmJtTzhvZk11WXlSZ1pEUnBVSW9BUXpwY3JoN0pkTTFDWmpab0ZPaFl2QnNOeDl3M3pvMnNRellIQzlpaUlsaGtvTHVfdm5IMV9GMXFJdHNhWQ?oc=5"
       }
     ],
     "정치": [
       {
-        "title": "[최연혁 교수의 정치분석] ③말과 권력: 78년 한국 국회 담론의 궤적 - 4편 - 뉴스핌",
-        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBmUTJSbC1oWC13YzlybTJjWU9VQ2V3TkpocUpIcXo5OUNvUjhwQXktajZtVTItZ2RWWE8wUVl1OVVjOWZjb2xfYUN1UGphc2pkY0t3blVUYk4xWXYz?oc=5"
+        "title": "[오늘의 국회일정](7일·월) - 연합뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5JMXg3WDRwdnlMNUI1Nl9DdU54cHR2WmxSZzNOaGtBRkJrZVl2d0xnYWJScHp2STRjLUxxQllwSWZCT2ViWExuNExOYVN1emdhd0VYc1hxZkQyc0nSAWBBVV95cUxONmd1alBESTFyOWczWnlieVZKaDczY2xDd1pZMDNFcVgzUUhYM0pPcDVFRFNsdmQzaURYXzdPVXpWRFIwekRVcmdaMVg3T0RqQThrZmVHb3RhWS1rLXFNSUQ?oc=5"
       },
       {
-        "title": "9일 의총 보고뒤 15일 국회 처리?…與, '曺탄핵 열차' 시동 임박 - 연합뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4xaU90WHNOQ180Y1hKNURtWHhsSVRQZXNwV214dC1qMTZQNmpJSDRudldsR3NMZmhSY3dZMFVHV1FvMUowR21hWHd4WmltU1BhcXhqQTktZGdSY3fSAWBBVV95cUxQSU02RlZuZFd6RXdGTklUTG1DcG9qUllkQ2FFYm5VMlNkVDc4QzR4aHZQaVRhQWZrV21vSHRqd3k0dmY4NzNpY2FzdFFsMXQzajJGS1l0S0p3YU5xaWExeG4?oc=5"
+        "title": "[오늘의 국회일정] 국회의장·상임위·세미나·기자회견·주요 정당 - 12월 7일 - 뉴스핌",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9pN1g0aHhjQ1BkcFZwTnQzMlc4dW16b0phWVdlNUJYelFiVWNVS085MWNaR1V5dVVfeFg4VjNnb2dsREVOWnpCWnBOcWxpdGVLNkFvNEJ2QXFJWDNo?oc=5"
       },
       {
-        "title": "조희대 탄핵? 해법은 정치에 있다 - 주간조선",
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE55cVEwRjZteVVKUmRGdnNjNE1GTzNqRXRYWlBKcVFuY0ZTdHV4YnkwOUJTY0FRaHdJbThRYXp2MVpHOU05RjlkeEd1MGlLVlhJQVFaYW5saUJfeWNTUXY0clNiZGo5cU80T2VJ?oc=5"
+        "title": "이 대통령 부부, 靑 관저 입주…1,672일 만에 복귀 - 연합뉴스TV",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5WOUpOU0Y1QzVfYXBKMG54c3lCbjlHV2JCOFZZUXd6TGhILUdXeUxsbTdXZ05YWXA1NzhOR1dEeU1XaVZqTGhRRkdRcFk2MzJXSGpaTlcyWmlXRGx6OEZZekMwczhrcHc?oc=5"
       },
       {
-        "title": "李대통령, 민주당 4선 의원 만찬…김민석·정청래 화해할까 - 문화일보",
-        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1feUEtQXN4UVpxTzhCa3QwNFRma3lDYUdaUkx6N015emV6UDljbHFGUmFybTdod1Q4WFVobUJaT3dNSTdJaGhQR3RneHJjRGlG?oc=5"
+        "title": "장동혁 “李대통령이 내란…탈옥특검 싹 다 감옥 보내야” - 문화일보",
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBuRGdpOVVQcXVPaWVZeDN0U05tYU5BaDYxUjIxdGdEOEdhd21ueV9vdUVzVGFhcGpja3JfMWdGOFhrYzFLc1UxejVVdkRKdmot?oc=5"
       },
       {
-        "title": "국회, 내년도 손실보전 집행 근거 마련…최고가격제 이어지나 - 연합뉴스 한민족센터",
-        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4xeVVBSkVmQnlxVGdwaDNDb29kZVN4N0NlaFNIUmNDRFFicFZvY3RlTGtEenNlQk91WWhrZjd1S1d0a2Zxb0E3TDNfQWxRRXlYU3BnQXg3a1hNdnpIZjdpcWxOWGFPblpSeTMxS3VsZDlOQkxU?oc=5"
+        "title": "청와대 관저 입주 이 대통령 첫 출근…“직주일치, 일할 시간 확보 기뻐” - KBS 뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBtR1ZYeGdtMmk4djZmTm0xVkh2YXNYeTV1anppVm01SnEzVkVycXgxSlZjSXl2eEY4WkFXZ0hLUEhtM2ViOUdvajJYcGlZVmNhYXNSd3A1bmtubms?oc=5"
       }
     ]
   }
