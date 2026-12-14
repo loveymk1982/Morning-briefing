@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-13 18:31 KST",
-  "date_label": "2026년 12월 13일 (일)",
+  "updated_at": "2026-12-14 18:55 KST",
+  "date_label": "2026년 12월 14일 (월)",
   "weather": {
-    "temp_now": 3.2,
-    "temp_max": 5.1,
-    "temp_min": -1.4,
-    "rain_prob": 37
+    "temp_now": 4.4,
+    "temp_max": 7.6,
+    "temp_min": 2.3,
+    "rain_prob": 40
   },
-  "summary": "좋은 아침입니다! 2026년 12월 13일 (일) 아침 브리핑입니다.\n\n🌤️ [날씨 및 옷차림]\n현재 기온은 3.2°C이며, 오늘 최저 -1.4°C / 최고 5.1°C입니다. 아침 공기가 꽤 쌀쌀하니 보온이 잘 되는 겉옷을 꼭 챙기세요. 강수확률은 37%로 비 소식 없이 맑은 하루가 예상됩니다.",
+  "summary": "좋은 아침입니다! 2026년 12월 14일 (월) 아침 브리핑입니다.\n\n🌤️ [날씨 및 옷차림]\n현재 기온은 4.4°C이며, 오늘 최저 2.3°C / 최고 7.6°C입니다. 아침 공기가 꽤 쌀쌀하니 보온이 잘 되는 겉옷을 꼭 챙기세요. 오늘 강수확률이 40%로 예보되어 있으니 우산을 챙기세요.\n\n📰 [분야별 오늘의 1면 헤드라인]\n• [글로벌주식] [미국 주식 돋보기] 나스닥100 입성 호텔체인 힐튼…건물 소유 대신 수수료 수익 - 매일경제 마켓\n• [경제] 이 대통령, 외신 인터뷰서 \"지금 한국 주식 가장 쌀 수도\" - MBC 뉴스\n• [연예] 걸친 것만 7000만원 훌쩍…고현정, 역대급 하객 룩 '감탄' - 머니투데이\n• [스포츠] 프로야구 키움, 자유계약선수 함덕주와 2년 총액 12억원 계약 - MBC 뉴스\n• [정치] 이 대통령, 미 동남부 동포간담회…\"대한민국이 든든한 뒷배 되겠다\" - 대한민국 정책브리핑",
   "news_categories": [
     "글로벌주식",
     "경제",
@@ -16,10 +16,115 @@
     "정치"
   ],
   "news_by_category": {
-    "글로벌주식": [],
-    "경제": [],
-    "연예": [],
-    "스포츠": [],
-    "정치": []
+    "글로벌주식": [
+      {
+        "title": "[미국 주식 돋보기] 나스닥100 입성 호텔체인 힐튼…건물 소유 대신 수수료 수익 - 매일경제 마켓",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1aSjgzSHpyVlJBRHVEYnBJM3dObDJQMkxxY0QxeVEwZ0JzbnF4ZnlfZVBYWnlKS0l2eUl2RmdFYWVrV1YxZEdHbEVYZFZybm9YZFE?oc=5"
+      },
+      {
+        "title": "[2027년 글로벌 증시 전망] S&P 7,800~10,000…이익 성장·가격 매력 - 연합인포맥스",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1xR1B0ZjhQV3lYU25IVlg1bF9VNzNhaWVfU3JyYXBwbnRSLVFFVHR4Mld1TFNkcmJIWkFjUlRiVHYzMzR2aEc2VEZRbVBlUnhWVHpZUU1zYXdFaTZVLVBBcDVLM21UY1huYTFtekR5SE8?oc=5"
+      },
+      {
+        "title": "악재 해소에도 반등 못한 미국 증시…연말 산타랠리 기대감 약화 - 전남일보|진일보",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9DSFZFTm83XzNUWGJVNU8wcWVxekt3NXhFanFtSzZFeGs5clRuX3FvQ0t4aXpKTFhuZGtpVEdnU2FZdTJMWFhWWC0yb2R3WDIxdlg0aWpBa045Z0piSVJueUVGelpFTnJOd0R5VzBsVQ?oc=5"
+      },
+      {
+        "title": "AI 투자자금 우려에 글로벌 증시 급락…코스피 · 삼성전자 모두 하락 - 영남경제",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9hbXV5aTNoa1p5SHBaVld5WTZRVFpoTGZEQndld0lKeldTM2FIbF9BUUp5OGJHdGpYcEVfOG5zSEZKd1dHZXh6aDRjRWt1RXpRcDlvN1VmVlhqQ3pLNTdScDFfdWZOaDA?oc=5"
+      },
+      {
+        "title": "“증시 아예 박살나야”…금융위기 때도 없었던 연말 약세장 오나 [머니+] - 에너지경제신문",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE84TW5JRUhUaXZWa0poZWdNVDJTTXhaa3pvd3V1VnF1Uld5SUJBSkg1eDRhNl9MNUhfRDRTaEVhQklSU2NVZW9iLS03VjFCWVZQRUFMUDFmcVY5aVU?oc=5"
+      }
+    ],
+    "경제": [
+      {
+        "title": "이 대통령, 외신 인터뷰서 \"지금 한국 주식 가장 쌀 수도\" - MBC 뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAwT1VCM1A5cE5IVWFPczBGa1hvb3NSNElLRkl2a29UcFRKQy0tc0N2SjRMdmdaeXhhdXI1NFA0SUxzcnJhMHFob1ZiR19vRWpQeXpPN2NlQzZlV0JWUTVLOTJQZnF4YkgtcFpQWEtRblJKM2lRTGxSc0pB0gF6QVVfeXFMT0hPZFZ6ZjNtQWp4Tm9zNEdPZWtVejRxYUNhYUNIbG10SnNyS2U4YnFVZGdnRWQxV3B5NnBxbjM5bGtzVFJ2Wk9kd0RfR2EtQnlIMi01Vktxdks1Qld0czl5N3I3bFNUSjhJdndyZDJXbTdURDdsRWdwZUE?oc=5"
+      },
+      {
+        "title": "정년 60세→65세로 연장하면?...한은 \"근로자·은퇴자 모두 여력 확대, 국가 부담도 줄어\" - JTBC",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9vSUh4cURucnFBS09obHBKa1dfUkFpZ3RaSVNBTmt0UFdpbU0xdDViUTVkakdiVXdxcUNvbi1zaENFWWJObFZ5Um50M0kxVkJIV0dNRw?oc=5"
+      },
+      {
+        "title": "\"국민 누구나 AI 비서 쓴다\"…SKT·카카오·KT, '모두의 AI' 대공개 - 연합인포맥스",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBVVEJfX2dMWW9EUTJXc2JmY0Y4RzhDc2lpN1lIbVNqdXZiRV9UTzc5T0VVTWs2MzAtZDh5b3VRRHpQVDhDNzlpdWRWdEVKQzN0b3lzZWcyVnlWcEtPSjJteVRUT2NjS182TWljeDk4Umk?oc=5"
+      },
+      {
+        "title": "\"토허구역 확대해도 올해 강남 빼고 다 올라\"…재지정 유력 검토 - 연합뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5FdXpweGx3WTVMaHdsSEIxajF2a3lWVTFMV3c2VEw2ck9TMzdLc0dMb3VkVjBVbFRzaENwZUQwdjRaMVRjZGFzRzU5b0tkWGxGc05tWjZJWkFrajTSAWBBVV95cUxNamhMZGdad2JZNXNWZExmQThiVmgwVFlUMVlpLWtRRzRFUGN1UkpuZ0NlQnpEYjBxcXB1cGpLeS1HVjFId09pU3JYT1duUWRsaGx6cE9MVGJoWE1CSmV0dUU?oc=5"
+      },
+      {
+        "title": "코스피, 1.3% 반등 5,100선 회복…코스닥은 3.7% 올라 - KBS 뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5CRUJBcGFyNHJSdEI1M2Zndl9RZXNtbDZxVFcwNndsMm93RW56b2xoVFc2emVxOF9BMmNQa01TMDFQSWw5N0pIdUNNYzVJazh3TjZTNFJoczgzYUU?oc=5"
+      }
+    ],
+    "연예": [
+      {
+        "title": "걸친 것만 7000만원 훌쩍…고현정, 역대급 하객 룩 '감탄' - 머니투데이",
+        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE81eFl2aFptbm16UGdTV2loSnhva1Z6bk5STWQ2ZFV1bUxQQzlMRmg2ekotMC1vbFpJa2xtdXlMQ19fMFBzN2s5ZXJPQ1hWZ2pMMkFMZEo5emJvZlV5OGtVOFBQQmY2Ukp4aEQtZmtwR1g5dVnSAXhBVV95cUxQZ3ZUMnI5aDlQSDgyRHNNamRyRkRqdlU0YVhmTWsyZmZKZV9FR1B4SlpfdXdvODVvcS1fS2pPOG0zaVlKWXgyYmVEaWkwbk4weVFUUGFwMVFBYUhjZ01nY282SnFKNjZBM05lRjBDRlU4Vy11RW5IcGc?oc=5"
+      },
+      {
+        "title": "이혜영 “이상민 빚 모르고 이혼…30~40억 대신 갚아” - 동아일보",
+        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE51a2gtU0xiTlM3ajE0cm1CSFRFZU1nUnVjT3h1dEZUaEw5T3doU1ZoeDdoc1lHZXNtbTZHeXdEek1ERWxpdlFjeDlGaEl6YzB5S3d2MVAwWmdNQWVNTzgxS3JQdzI4c1pZUU54Qzd0a0U5aHRIeW9WZmVxbXZkUdIBZkFVX3lxTE1nZnlwazlvMW5sU215bUVtd1ViZVBaamhhTm1aeDFxYXpOS1ZtV0dYUDdXazU5QVlYeEVOWXJSek95Wkl4UFhrWUVnVXF6LVljU1ItbHVSeFdZbGpWRHpqbU1sUkozUQ?oc=5"
+      },
+      {
+        "title": "이재욱, 군 훈련 중 어깨 부상… \"재활치료 받으며 복무 이어가\" - 한국일보",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9sQkY5VEU4d193aldlS1gxeWFNYWpNY21IMHZLOTVWdmczZjhIcGw4SUg2S2RYU1NnVDBpWVVjbXVkTHN0b3QwYmVWTmNINGlBenhnbGYwelVRSGtFQ1pid2Q5SDB6T1REeG0wVS1n0gFzQVVfeXFMT19Fc2VKa1pfRHdOczV5Q2JuclJhVW1FbU1hdmZmMEdWdHJHTlJuXzhpSzJfbHRqZU1KR01TX2pJS2VpeElpa1Ixc3k2bkpFZjlVR0JHRlBNU2p4cXBKZGJ0WHd3WHJWeFpWbFRqT0hZQVh5RQ?oc=5"
+      },
+      {
+        "title": "우지원, 자식농사 또 대박..첫째 '미코 眞' 이어 둘째 '한예종' 합격 - Chosunbiz",
+        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPaG9uMkR0ZkYyOVk5VXg5TzFCMGZ5UkJhWFVpRHNzdW15Rm5BeVZqY1ZNTEdBS3VyeExnLXR4ZUh1dWRmdm9WcWM2ZUpuLWhtaDlONEYyUVJGdnVINFJjSTNueWI1MkthSW54dFBJZFJRYVdjYXF0UFB2VlJ5Uzd0S0htTkRxT01nUEdQVmxxWk1OWG_SAacBQVVfeXFMTklObThMWmdYMTVVSXJFdXVfb0RIUDBkbEF1VGpxamdqZlB4SnU3OGhXdThBNXBvU3RTdmo4d1VPb1RZSkJlZk9tWnJKMjJKbmZXeFRnWVlZbUtqTUtZR1RnMzduZVF1blhaWWFwTUdfcGVCOFR3MEljWUo5WldZWV9qeVFZejlSQ2EyOTMtMXRydmtQRUlJYVhpOWo5bWg5NDJEWmk4YTA?oc=5"
+      },
+      {
+        "title": "노사연, '발음 어눌' 지적에 돌발성 난청 고백 \"평상시에도 보청기 착용\" - iMBC 연예",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA3ZU5ZV3czNGdCX0Y5R3dPbGc2cFJFLWxPYXlfYzVmVktKRnhDbVpLcWRjaUc0aFB0V0tmeElvaFNLZjlUclc0SUFlUmtHZW03cndxdjhvTG5WTVl0bWFiMA?oc=5"
+      }
+    ],
+    "스포츠": [
+      {
+        "title": "프로야구 키움, 자유계약선수 함덕주와 2년 총액 12억원 계약 - MBC 뉴스",
+        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9DZEwwSkZycWV6MjdjZ0hUTkw1VkxqZUQxSGFRalIzWEU0U01HazduLXpFWGpfQi14Q0M0MVNHbzdFRGFqUWtWZXhiTmJOaDM1LWV2S2dXRkktOF82X2piU3JkR2JsMGlkaWN0OFFITmt0dkRtU2800gF3QVVfeXFMTXFRVFY1WFNJelNnZ2czSDNVQjVVZjNQU2hINzRrNF9FNW1BWFM1RzI4bmVnaDI5WkgzYzQyZ0dGU1pkbXYzbHZoWFVFQS1rN1FzZ0xBNlJyY0JhVjRfZEswOVRKY0ZvbVI5WHlDOHotNTBsWVNlS28?oc=5"
+      },
+      {
+        "title": "배드민턴 박주봉 감독 \"압박·부담 심했을 안세영…빨리 아쉬움 털길\" - 뉴시스",
+        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8xOHZaTnFKRHRjLVdMS1BVdTBYMGFod0dBdXVjWWE5QVJQWEZFNllWUC1aRjJCRXYtWmEzZ0ZUQW11blVKWDFFNXVLTlloY3ZCUGpMUWZQTl9uN1BmeG03WUFuVkXSAXhBVV95cUxNeG1wcm5qTWdNUG10SDQ4TndNU2ZRQ0dDUTBDbkcwVFZCbEdOd0lGYmczWS1pcGRzV0t4ZEV0dkw3S3hQZUxldk9FempNd24wMEQwdk9kUGsyeTdHZlpFNFpkdzFhOUZETkdqcXctMGxlbTE4RmZjVWE?oc=5"
+      },
+      {
+        "title": "투수도 야수도 괜찮은 선수 나온다…'100억' 홍창기 보상선수, LG 행복한 고민 될까 - 머니투데이",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1udVlUQS1sVEF6N3dra2ZRb3M2Z3FjajV2Q29TQ3FqMXFCUDd6clJzVnRLRElxSEVJcUxhVVlwdmlHYVhkMG54MTNBUUxEM3lhR3RobnFQZ0xxeFJteDlsV1pEMHYzUWRDUFHSAW9BVV95cUxNUXJpSUZJZ3djRS1UQXNGem5TbVNEb1RFOVR2S1N1Q1VoQ1lyMkszbGJpcnpSTzNlbGJwU0RYdXlCRFgwZWpOR3pCNmN5TkJCMUMwYTlMcUdYdTZQNDhXVkRpTGdjdURUZGJORHMyWmM?oc=5"
+      },
+      {
+        "title": "광주FC 잔류 응원에 커피차까지…유튜버 '은채이모', 팬들과 함께한 뜨거운 하루 - 전남일보|진일보",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5DemZ5MHY2U0dlV1BidkY1al9sMDBZcTRyZnZnTjE4NUtiUmVob3l1dU5lek54VVk1X1lIWkkyRVZTUHMwX0ZtRjdUU3lJbGZXYjk2MHVXN2w2ZzdadVNjUWJNVFJsYXI2LU5lYVd2QQ?oc=5"
+      },
+      {
+        "title": "\"잘하는 것 위주로 경기 운영\" 남자복식 세계 1위 서승재·김원호가 밝힌 우승 비결 - JTBC",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5tR3hjZ1k3RTVLdWlVSFpnNTZUdnBMMUdPVTZ1V3Jjdl9zYmRYWU4tTUFiTUUxS3R1S1RxSUNrNXFYUWdmY0ZZbWlfSHNvR0tDdUVnag?oc=5"
+      }
+    ],
+    "정치": [
+      {
+        "title": "이 대통령, 미 동남부 동포간담회…\"대한민국이 든든한 뒷배 되겠다\" - 대한민국 정책브리핑",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9BZVJRVFZaY2l6c3ZDclMtaThBWC1Gd1hlekktRDBGRTI4VHd3WHRhRnctWkVwU0JYaktvQ01RU1RkaFI0WVRfbjZfdElQS04tdmRuWF9YeFhtWlltMnZpZDZNSDdXM1VlOERSVg?oc=5"
+      },
+      {
+        "title": "이 대통령, 한준호 행안부 장관 임명안 재가 - 한겨레",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5XZ05KdDRNa1lvSGN6WWd2WEtVbGstRktYM3Vmak1BN0N6dW84RDlKaEd3NjBabHlyS2thWm4waHY0SjBzMzlBdDQyWlMwMmFhT0RSOU1QZ29sNG43TzZwcmRPRTFhRWVxYkZ3?oc=5"
+      },
+      {
+        "title": "속보 국민의힘 \"오늘부터 국회 의사일정 전면 보이콧\" - YTN",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBIRXlwX2NRSl93Mkg3ZUlNTFpJcWNieXdNMHN5dS11ZzFOMndRUVRORnNrOXlzUnp4SjBTd2dXQUt6WmNiQTRNR3pyeHBfdmtxMUZsTGs2RjM0UExfNFE?oc=5"
+      },
+      {
+        "title": "‘여론조사 꽃’ 대통령 지지율 36.3%…서울 26.6%, 전국 최하 - JTBC",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9OeUtqbnVRUkpQRC15Ym1WcDNsd050ZFNNUFp0dXp5alFaTjFXRlhKNERodVlmdVZiNTZvWGNqY0hyaUxnMGlKWmYtdHhHdzlDcTBMWA?oc=5"
+      },
+      {
+        "title": "이 대통령, G20 참석 마이애미 도착…동포 간담회로 일정 시작 - KBS 뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAtUWpnZDhNWjlwSnY1WlpFXzhOTFFmZ3Y0R1htM2VQczlUR2ZkM09zX0VSVVRiVFg0MFJMbG96UU53M0dpQ3R0cW1XT2Z2aFBWSDZId0U0c05HcmJwZUxIejI3bjRiUQ?oc=5"
+      }
+    ]
   }
 }
