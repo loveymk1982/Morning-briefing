@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-18 10:18 KST",
-  "date_label": "2026년 12월 18일 (금)",
+  "updated_at": "2026-12-19 10:07 KST",
+  "date_label": "2026년 12월 19일 (토)",
   "weather": {
-    "temp_now": 0.2,
-    "temp_max": 5.1,
-    "temp_min": -4.4,
+    "temp_now": -3.9,
+    "temp_max": 0.5,
+    "temp_min": -7.2,
     "rain_prob": 0
   },
-  "summary": "좋은 아침입니다! 2026년 12월 18일 (금) 아침 브리핑입니다.\n\n🌤️ [날씨 및 옷차림]\n현재 기온은 0.2°C이며, 오늘 최저 -4.4°C / 최고 5.1°C입니다. 아침 공기가 꽤 쌀쌀하니 보온이 잘 되는 겉옷을 꼭 챙기세요. 강수확률은 0%로 비 소식 없이 맑은 하루가 예상됩니다.\n\n📰 [분야별 오늘의 1면 헤드라인]\n• [글로벌주식] [글로벌증시] 뉴욕증시 상승마감…엔비디아 12% 급등 - 연합뉴스TV\n• [경제] 코스피, 美 반도체주 급등에도 약보합 출발…마이크론 시간외 급락 여파 - 연합인포맥스\n• [연예] “왜 날 미워할까”…식사 마친 조세호에 국숫집 사장의 돌발행동 ‘깜짝’ - 매일경제\n• [스포츠] 김연경→‘8억’ 여자배구 연봉 1위도 뿔났다! 'FA 기준 변경' 연맹에 작심 발언 “출전 기회는 누가 보장해주나요” - 머니투데이\n• [정치] 이 대통령 \"한-페루 방산 협력, 조선 등 전략산업 전반으로 확대\" - 대한민국 정책브리핑",
+  "summary": "좋은 아침입니다! 2026년 12월 19일 (토) 아침 브리핑입니다.\n\n🌤️ [날씨 및 옷차림]\n현재 기온은 -3.9°C이며, 오늘 최저 -7.2°C / 최고 0.5°C입니다. 아침 공기가 꽤 쌀쌀하니 보온이 잘 되는 겉옷을 꼭 챙기세요. 강수확률은 0%로 비 소식 없이 맑은 하루가 예상됩니다.",
   "news_categories": [
     "글로벌주식",
     "경제",
@@ -16,115 +16,10 @@
     "정치"
   ],
   "news_by_category": {
-    "글로벌주식": [
-      {
-        "title": "[글로벌증시] 뉴욕증시 상승마감…엔비디아 12% 급등 - 연합뉴스TV",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBOV0xOUE1zd3k4QTMtVXpTNXRtTUpZa0JseFlSVGRGbklOZmVYSnpkb1FQcGJHbXhHZU9Rb0pVMU1uN0lBMFFwdllWNFdmeHNkMjBoNDJhWFRSQ3VoakxVQ2tOSUhkdWM?oc=5"
-      },
-      {
-        "title": "글로벌 큰손들, 190조원 산타랠리 되살리나…나스닥 2.9% 급등 - 한국경제",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBkTHF1bWpUa0pmei1DWlRmNnhvZFoyWGdtVWt0UFJFaFBCb1ZfZS1OZ3p5MTlSUU4tV1MxNUM5RUNfb1hScGZJb1NET3Nnbko4aXBBenl4VFdKdw?oc=5"
-      },
-      {
-        "title": "[미국증시] 사상 최대 옵션 만기…반도체 랠리 시험대 - 자본시장뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9MU1dwYXNpV3RGY2dTWV9tWVNsUG5OSFVxb0FHWVNJOGRoQTNaTDJrZkoxa0FYZWZ5OE1TeUlIYTVSOF85RFZhMmlJUksxNXh4VDE2aFVEMEZkZV9sSThNNkVoMHB5MnZB?oc=5"
-      },
-      {
-        "title": "[오늘의 글로벌마켓] 뉴욕증시, AI 및 반도체주, 이틀째 강세...3대지수 급등 - 오피니언뉴스",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5tQjROOE9fcUR5SXFleERhaHJ4MVhEUTdMb2xXMjRzM2ZDX3FEbWV3YktCOTRaanQwMGdRdkVjNUFEQXpNMjNvZmM3d19KejlpTmVGY3BVYk43enBZdVZWUkRQXzJENE9xWlFTeGhQaXE?oc=5"
-      },
-      {
-        "title": "반도체 매수세 유입 미 증시 강세 - KB Think",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9RVFpEUWVFYVhhN0JNNlRzb3A3NlY1YnVUXzQ0UTRIVnBsWnlUcEdVN21VaFR0c3AyLWY1eVdfZ1hsMlJ2R3lGUUF4ZG02MTRwak1KZXh0VGhMdi13b0dLdG1WOURJRkJ1NUtFNw?oc=5"
-      }
-    ],
-    "경제": [
-      {
-        "title": "코스피, 美 반도체주 급등에도 약보합 출발…마이크론 시간외 급락 여파 - 연합인포맥스",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA4TklpeUNkcDdxMGpLSEdQTm1iOEJ4cGxEdnN0SV9tNVRPanhNYXg2NzdDd0ttYkdSalk1ODA4S1JyM002Nk1JYzVaNFN6S3FfbWEyYU5EanRoa2hGR3ozMFZXaDFDV1lNMkF5Nmh1QlM?oc=5"
-      },
-      {
-        "title": "AI 반도체 훈풍에 뉴욕증시 이틀째 랠리… 나스닥 4.14%↑ - 네이버페이 머니스토리",
-        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5RSUJvanU1VzE3MFpyX2tyR2NFVDZJRElueW1DM1dZZV91V0pSUlk5eTN3ZHhlUmpocjdJalYwWHVDaEZJcmxPSEt6S0tJMzFwR2dyNjVpSXE?oc=5"
-      },
-      {
-        "title": "미 상원 이어 하원도 중국차 금지법 가결‥트럼프 서명 여부 주목 - MBC 뉴스",
-        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9KRlBOUEZkWE5aTXpRSlVhZjNHeC13XzRzZ0ktNDMwQnJWLVVYcXc2ZHJYN1ZJS0FfeVZEc0dGQjdEOUg2VmRJajRhQURhMnZYRjlOci0xOTd0bUJDU2RvenNaRThBVk5EUU85by1TM2NCN3RKWVHSAXZBVV95cUxQbk1GTUNZN3dzM3l0UWRwcGs1cWRoeE1pWGZna0RRb3JGS085MTVTbHZYc2U0eFl5c2c0cVdnN2FycVM1cmZ1Rl9hVktHVWVCYVdlYk9FdjBDd1VWcUNoeVE0eF9fSjhlbWY2NEZyakNtTXc1cVNR?oc=5"
-      },
-      {
-        "title": "러트닉 \"젠슨황 기소 안돼…트럼프 엔비디아 주주인지 몰랐다\" - 미주중앙일보",
-        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1GSFhReXVTcFlwdWlETTExTkktLUtPWnFnQnQyaHVuSE9pNUxiNVVVeHJ6T1BtS0VodFRETnN0WmtiUktxN2l2YlplX0ZYeU5UemtMWUpnTzcyV3FoYTVBV1B3?oc=5"
-      },
-      {
-        "title": "마이크론 실적, 시장 예상 상회…장중 7% 급등 뒤 시간외 5%대 하락 - 머니투데이",
-        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5DQkQ3SWt2UnUwRXhpUUx2bDZaQUdUT09LaXByMkY0MzhKTlM1RlpiMEFTR3ZycjROU21VWm1LZjVQVEdBT2xMRmVhUkVNN290LXk3UVJKQ1lHVkF5a2RaTVlFLXNoTy1f0gFuQVVfeXFMTl9pM2ZFU0VVcHNCXzNvRkY1Z0Npb3pSMlZ3Y0ZXSV9GYXN5eWhmM3JCSHN3eGt6cTlQUGRhd0ZZZ2FKLTQzajNJaXVkU3NfdHVHZXRyVXVCZTVnSy1RS0pTdnRxRzR4Rm9xeGw3T1E?oc=5"
-      }
-    ],
-    "연예": [
-      {
-        "title": "“왜 날 미워할까”…식사 마친 조세호에 국숫집 사장의 돌발행동 ‘깜짝’ - 매일경제",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1mSlNrVDgtdTdyZmNOZjFaaGxyUTQ3TVlPSXc4LTBLYTVocnotSC1WV2lzdS1WT3NKdXJCUllvaExHQ19IRmdSelNtM3MyaGZraVBxTA?oc=5"
-      },
-      {
-        "title": "[주말극장가] '어벤져스: 둠스데이' 흥행 독주…예매 관객 134만명 - 연합뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9WUkdfYjM3WndTNVVkdkRMTVJrSjBubXoxRE1OR0x5REQ3T1BsWl9Ha00ybk5DbXVwaVVQakw2MkozcTBkRzRKU2R4VGU0VU5zZGt1T2xIRk1KUXfSAWBBVV95cUxNMXdsdVdMS0hSZGtzYUlLWWtUVnp4ejNSUl9JUk5mS3l6UXozLVJ1dXRYYWUyRXRmb0wxa1NreG1NcUo0dWpOeHBFLWxZWlFoTEstVy1weXl6XzBDUDg2MkU?oc=5"
-      },
-      {
-        "title": "정은채·김충재, 열애 3년만 소원해져 '결별'..\"서로 응원하기로\"[공식] - Chosunbiz",
-        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQnRGNVg1S1ZNRWFIMHhfUjZvYnNacHo2ckRtTEYxUjZKbGhxbWdCRnJtaF9zX2ZuUGxjRlhqUFZ1ZEtXTVo3UXNSc1NObFg1TkxDRktKbFd1cVF2ZmRVWTctdWZxcUJldU51RVozVjU4MmlrNkVBNVhjR2VqQkl4VFM2bS0yaGFuX2pydF82SjNNUTjSAacBQVVfeXFMUGNyZTlpY2FMeVh2YXlNQi1MRzFHMU50Y3BLQUxWUF9Bb0JzLVgxbURkeW9BanJPcDF2NC0zSm1jc0YtVGZSLURJU2dwYUxiZGxTOHBSbm10cV9Eb2RnUHJuWURycXQ0aXk3bzRqS1FpUUxHTFVLbEQ4ckZqNXFGT0VqdjVGV0dMcmF5d3pUczNLcHZVQWRvVG9zbTR3Vk9QZEpkcm1pY3M?oc=5"
-      },
-      {
-        "title": "7억 빚더미 오른 김선근 아나 \"아내 쓰리잡 뛰어…이혼 제안\" - 머니투데이",
-        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBLcDlJYlJUejBOZU5pNEtWVmptVFlYQmNZeDlacmVoSWRCaWdybTJ3ZkdDQkFUVmw2c3VWa2JrWWktYzhKMEtVQXlReFRfcU8yS21Lcm1DNXAzby05T0hxVFk4QzhUNXZFUG1TcmpPZUdpSE3SAXhBVV95cUxNYXdSRDBkWnFia2cwZldneUt2ZVhEaTU5WkNDXzBRUW5tM1p2TWZldkhiY3Z6TGJ3d0EzcjZfV01CcW5kaHV3TXYtQkFIQjAtMnNycEIzTGRRaUhKbU1fbmVNMXp2b1pPeDdWZ0Y3UnlKZTNqcTlic20?oc=5"
-      },
-      {
-        "title": "‘욕망의 덫’ 장서희 비밀 금고 속 휴대전화 '충격 반전' - 국제뉴스",
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE81UlZFWUE4OHRfSW1EcHdEU1FYM3hfMzQtSFpubDUwenJxMGJvMDBSa05zZXJMMG5lNGEwcmY5QmlBRWVmWmp1dUFmc3hEMGFlbDd5UEkwUF9UcjNqX2NObEJNc05ScTYwMTNZVXB3?oc=5"
-      }
-    ],
-    "스포츠": [
-      {
-        "title": "김연경→‘8억’ 여자배구 연봉 1위도 뿔났다! 'FA 기준 변경' 연맹에 작심 발언 “출전 기회는 누가 보장해주나요” - 머니투데이",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9DSEhaYjRtTTJjaFRNU2VCbHFCa3NCQ2txRzRhWnZGdWVEelFVOU9SNTgwOUJoLUFlNGM5TUhCcFFJWWo5YlN4YTY0TW5oR2V5eEM1OTVRU3NPczBMNW1LR2h4R2NyTkU3VHfSAW9BVV95cUxQbGxGOGI2dkJmN2pFSHp4Vktha3o0dmNPNUZGNHVfQXBIM1pjdFNESVVRNm9kTnNMVkJPZGI4QUMwdXVOMTE1X08yYUF4eHZwTUh6Q3hQTFlfdkM2eG9GcUt2SWs2LWZQV2lnakhMb1k?oc=5"
-      },
-      {
-        "title": "김연경 “쉬운 거 먹는 사람 아웃!” (신인감독 김연경2) - 스포츠경향",
-        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAzUGJndi1NUHhzVFZwTU9pdXN6dWhabktYamJLVU9BR0Q1QkRVaTlKSFgxeldXeGt3a1d1aVY2N1dSM3RrTXNRbU1XbWVJRk5tWEsxNEp3emt0OTVwNWfSAWNBVV95cUxOOUppSDVRSC1FeXk2cFBOemgwdlJOdzBNMThHbEd1SzVzSlFEYjJjOTU3WXN5U1lZNU5KTjdHUEotM2JYQjdCRzFLVGZWRlZNUWlTSk9fOXZ0WGtyYXZMR0NiRk0?oc=5"
-      },
-      {
-        "title": "이현중, 꿈의 무대 NBA 밟을까…마줄스 감독은 \"충분하다\" 단언 - 연합뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5QX0wtajV4VGJsMllJU19qWlBKUEVQa3Vfakp2S0VlWmxwek1BdXR3OVk3MXRvcjYxRmZHanlXVXZpSzhvVXU0NXZyXzF0TnJzdHpSclJEWmpKMEHSAWBBVV95cUxQWWRjNHVNLUlNX0cyQVo1bU1vWTdneGpWc2RDWUh1NjMzUVozWkFSc1YwTzlmWmthblA4NzdwUjNucTcxM0lHbHQ2VVlwZTEtY2RfZlVpZXM1UUlSVmRBOWY?oc=5"
-      },
-      {
-        "title": "삼성 협상력 이 정도였나…'오타니 킬러' 연봉 동결→50홈런 슬러거 20만 달러 삭감, 일본 매체도 주목 - 조선일보",
-        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPVU13TmJkeE5UQ3ZSci1PdnA0eXpfQkpUZ0FlLUFzUVBSQUpKbnBDano1WWFuRkhoLWVQSGE1UFNjVHg2NkZUUUY2ZFU4MVB3VXJFbWZzc1BDdEs1cVdUbFN4ZGNNZENJbmhycnJxdHNnbGRVWjRaZGNXOTlvQWtITHktdw?oc=5"
-      },
-      {
-        "title": "[AI그래픽] 17일 KOVO 대전 삼성화재-대한항공전, 대한항공 서브 득점 9-6 우위 - 뉴스핌",
-        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBIb3pSaGJoUUw0TldHQ2FTWkNGMkgwUFc5SDJaUTF0Rld1VERZOTZNS0V6T3V0LVd0eFFOQklTWEVfZ2RHYjk3TkpnaG1TcV9RR1lwYlc4NE44VjhC?oc=5"
-      }
-    ],
-    "정치": [
-      {
-        "title": "이 대통령 \"한-페루 방산 협력, 조선 등 전략산업 전반으로 확대\" - 대한민국 정책브리핑",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0yN21iNkJNV3ZUMFh4ZDFQY01CTFhvZVhEM0JieWt4UXhUcUpXTUNQM2EzNFBjcGl1TXh3eEQzMThGeUhGcjlkdHNyYkExekVGNmRKY2hYbGpKdTlpaDI0VERXZ19VYno5N1RvcA?oc=5"
-      },
-      {
-        "title": "'겨울백악관'서 李대통령 만나는 트럼프…골프 회동도 할까 - 연합뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB2anA4bGlMSjhfTTlvM2VmRlh1RF9lMDNVbkJRNzNwQnUyd3JqbXFKaklLR0s0YW1EZEZJVWUzc0t2MTM5ZWxTTWZyNWs4aGN1WjFWRXJCbVJrdmPSAWBBVV95cUxPQ1ZrdThmMVZtT0RMMHFQZjNRYTFuenJfWDUwWThrLUdXeUdQdHYweE00a3RRWmFvN1RNdEo4cUdlRjB0YmRPY3p3d0h2ajZWWVNnTWJtc3FYZFVKV0ZPSTU?oc=5"
-      },
-      {
-        "title": "이 대통령, 페루 산사태에 \"깊은 위로의 마음…무사 귀환 두 손 모아 기도\" - 연합뉴스TV",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5rVURwbXlyOVFXaU12WjJPWGZ6dGRNTzJRR2R0S19lTzRNcWN6d2tYOHlsZUxXbndKbDltZmpUY2JsWlk5U2ZZaVRpQWFkcHAtWl8yc3p3d1hIaGJkMWpCUWNNT2g0Znc?oc=5"
-      },
-      {
-        "title": "이 대통령 \"페루와 K-방산부터 민간 상선까지 협력 확대\" - MBC 뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB2QmtWY19TbUNibDIwek1paVI4Yi16cmlhY1lacGZGWkFpdzBCNjJ3MUZqSHNraC1LbFJlOVIzT1NMdVZBQmZlLWU5ZHA1WFRWd0ZFTXFsejVxclMwQVhGSjREdm9QdW92dXFDTU1OVUg2S3ZZa0R6c2ZR0gF6QVVfeXFMTmtPY0lrNVVydTFwbXNNRG00SkJMUjNuYUhZMzl0QkVWdXpORWUxbzFKZ3ctM3Q1U2JmM0hWeE52STFSUXE1QlIzUERmeVBjN1ZQY1JJSlhXeTNYUVRKTm1lMlVuRGxrQnpWSGFwdDZ0QVNWQ2YxNG1Canc?oc=5"
-      },
-      {
-        "title": "박지원 “이 대통령 지지율, 잘못하다가는 10%대···반전 기회 포착해나갈 것” - 경향신문",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFByclpPYnpta1ZiSDZtamJwLWY5WUFvcFZ6UGNVS2t0c2YyN21DVkQ5dmhhNnZac1p6bWNWdlNwTWRwRDlDdjlSZlhRbkc2Q05lRC04OUhDa3ljUdIBX0FVX3lxTE5kaW9JaVE5azcxUXV1b1NQVFRNQ2lzaVNvdmNsYzJMbzU4VVo3VmJPeXFOc3BHQkVuTGI2OW5YT1doSGcwQ1FtQklONE9jYUM5OUV5YmRrOEVGWHhQajZZ?oc=5"
-      }
-    ]
+    "글로벌주식": [],
+    "경제": [],
+    "연예": [],
+    "스포츠": [],
+    "정치": []
   }
 }
