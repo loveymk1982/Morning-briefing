@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-19 10:07 KST",
-  "date_label": "2026년 12월 19일 (토)",
+  "updated_at": "2026-12-20 09:38 KST",
+  "date_label": "2026년 12월 20일 (일)",
   "weather": {
-    "temp_now": -3.9,
-    "temp_max": 0.5,
-    "temp_min": -7.2,
+    "temp_now": -6.3,
+    "temp_max": 1.7,
+    "temp_min": -8.1,
     "rain_prob": 0
   },
-  "summary": "좋은 아침입니다! 2026년 12월 19일 (토) 아침 브리핑입니다.\n\n🌤️ [날씨 및 옷차림]\n현재 기온은 -3.9°C이며, 오늘 최저 -7.2°C / 최고 0.5°C입니다. 아침 공기가 꽤 쌀쌀하니 보온이 잘 되는 겉옷을 꼭 챙기세요. 강수확률은 0%로 비 소식 없이 맑은 하루가 예상됩니다.",
+  "summary": "좋은 아침입니다! 2026년 12월 20일 (일) 아침 브리핑입니다.\n\n🌤️ [날씨 및 옷차림]\n현재 기온은 -6.3°C이며, 오늘 최저 -8.1°C / 최고 1.7°C입니다. 아침 공기가 꽤 쌀쌀하니 보온이 잘 되는 겉옷을 꼭 챙기세요. 강수확률은 0%로 비 소식 없이 맑은 하루가 예상됩니다.\n\n📰 [분야별 오늘의 1면 헤드라인]\n• [글로벌주식] 도널드 트럼프 미 대통령, 긴축·통상압박 속 미국 증시·코스피 요동 - 브레이크뉴스\n• [경제] 호실적 발표날이 주가 제삿날…마이크론과 함께 파랗게 끝난 코스피 - 매일경제\n• [연예] [AI연예가] 이상민·이혜영 40억 대위변제 공방부터 MC몽 결혼 소식까지 - 뉴스핌\n• [스포츠] ◇오늘의 경기(20일) - 연합뉴스\n• [정치] \"핵잠 추진 동력 확보\"‥이 대통령 오늘 귀국길 - MBC 뉴스",
   "news_categories": [
     "글로벌주식",
     "경제",
@@ -16,10 +16,115 @@
     "정치"
   ],
   "news_by_category": {
-    "글로벌주식": [],
-    "경제": [],
-    "연예": [],
-    "스포츠": [],
-    "정치": []
+    "글로벌주식": [
+      {
+        "title": "도널드 트럼프 미 대통령, 긴축·통상압박 속 미국 증시·코스피 요동 - 브레이크뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE56WXF0ZTBnLUtCTnRQejFnVm5iQTdmWVVabGFCSVpOTk4yMThHYUFsZGE2eE45RHNvODJGdzlLdkFQZnhwaEthQg?oc=5"
+      },
+      {
+        "title": "[이슈+] 美·日 증시 반등하는데 코스피 ‘롤러코스터’…연말 ‘산타랠리’ 올까 - 에너지경제신문",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5EcWpoTk9LUUE1bkZnQVFwMEwtdVA3UlMteDI4WFEwS0J1SUVaLWt6Tm1oZzYxMURoTXZ3dUN1c1BJTTQ4emV3NkxFVC1lU3k0Zm8zRmNMbFBFak0?oc=5"
+      },
+      {
+        "title": "미디어원 모닝브리프 12월 20일 | 일본 금리 1.5%·서울 토허구역 연장…성탄절 앞둔 증시 - 미디어원",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE01cThRNEJjdHVtOW5fWGgySnBhQWE5OG5OWjVlUTQ3QnI4dmNKNDdmRG1oUDR3emhtSFlQdkdfMXdTeUFxRUdLSTlhbXhkUFI1SjQ3Nmh2U3BBWjNtOVNkRHpnT0FrTVJ1UXJfMThPUUM?oc=5"
+      },
+      {
+        "title": "[12월4주 글로벌 증시 캘린더] 산타랠리의 변수는 물가…성탄 연휴 직전 美 경제지표 집중 - https://www.theconnectmoney.com/",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9RdkttdlFqWDVLdXNhOEdMazh0dzhibHA0WE95YjRmRjB0bUlNTkpQN0twOWp5U3h5QXZVUk1GelI1VGZOREJoLVZ0ZXZZOHB0Wm9IT2dOQ2g4b0w3MjdPSA?oc=5"
+      },
+      {
+        "title": "SK하이닉스 ADR, 132.26달러 하락 마감…한국과 미국 증시 가격 격차 주목 - 제민일보",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBqRXhKQklodE9XZGhZNGljS1JlZTVCZFRXZVdoekxTc2NManlrX2JCMVE5YjNoZElhWmxZZnhOVDdGMlJZVllQVWZWY2ZGdDVfQ2RjOUhZVHlXckx2enNwVE1PcUdZZzg?oc=5"
+      }
+    ],
+    "경제": [
+      {
+        "title": "호실적 발표날이 주가 제삿날…마이크론과 함께 파랗게 끝난 코스피 - 매일경제",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE16U2JRVHh3a2czcWZlT0RUbGZTeEZEQU9VdEhsVk0tUURuM3c1Q0JIR1hnR2pMYzRMVDUtbFFJQ2VibWpNWFBRLXU0a2dEdXhMRXc?oc=5"
+      },
+      {
+        "title": "앤트로픽 시총 2조달러…AI 낙관 부활에 나스닥 주간 5.5%↑ - 조세금융신문",
+        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5vVkVmVFhNNlZvVkl0X0VVSkJSdG1LT0RLbTNYNjVNajUzcVVHUmo0ZnpOTGlfTmpDblVzRDhpYmxwV0JONElkV29XY1F5X2pDWlVrUzhYM1QxNmhvc0lPYU9VVQ?oc=5"
+      },
+      {
+        "title": "골라 담는 마라탕부터 AI 구독료까지…정부는 물가를 어떻게 잴까 - 뉴스1",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5JcE1NdmJSQnkwMDUtRi1DWXA5MVlSVDhZa3lfMGRlcFpHSElmaEZidVZ1MDRtZ0dXMWx3WmVwNTVzMFRfRmdfQkRnY2Q5eTRPR0c2Vw?oc=5"
+      },
+      {
+        "title": "'농슬라' 대동, 회생절차 개시 신청…ARS 적용도 요청 - 연합인포맥스",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5aaUNyU3o0R2YtRXlXdWtxeVlzVXhRVGpKc2dLdDk1VGlFbDRGN2kyeTNUWXBNSFJWUlZFbkJrelo3S3ZXMDBmYmg3bU1OREVxQk8yZ055bW45WFduamExanlVeDBfM3ppMFYydHBvb1E?oc=5"
+      },
+      {
+        "title": "전국 아파트 월세 100만원 시대…서울은 170만원 넘었다 - 뉴스1",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE42R3d6bkZJMDlMZ0pOV3VjVUJDNWhfMUk0cjVQS0c4YmtSU2ZkWk9EMnRpZWZNUWpOYkhLaUVtbnZueTVkRlRra3JMYUFBWjZsbG9HdEEtdnlyblk?oc=5"
+      }
+    ],
+    "연예": [
+      {
+        "title": "[AI연예가] 이상민·이혜영 40억 대위변제 공방부터 MC몽 결혼 소식까지 - 뉴스핌",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0tZHBVby1rWEh2RUpDbWdsN05wcTdfQXo0NEJDckhDcXFxbEpCNkczRlAtSFQ4Z044d0VvbEpTVmlNTFh4eHBvUXJvc0NOYWhCYWs2WXhFTEFtajk3?oc=5"
+      },
+      {
+        "title": "'어벤져스: 둠스데이', 4일 연속 1위...누적관객 219만 돌파 [박스오피스] - 머니투데이",
+        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9ubERBX1BWa1g0b0JCUkV6cGx5UTZpLUU5X1lNM2cza29UWnI1VURvU2hLWkhEamhRaXhzakFQTjRodnZTZnh6ZEdrSkROaFJWWjJHUmNkdGlKaVNSaFloTU53Wlp0el9BZ0xvQmZ1LVlRaEnSAXhBVV95cUxOTnBTZDVfRURubXp5QktDTk1Ram9GMjV5aHJiV0VaV1h3TjFnVWc2WFlmX3l1Tm5yc3hJVW5XZUVUWWhUVGdkMGMxd2tHR0hHWTI2ZmRBalpFUmxYc1JPY01lZEtMTGJRRGJXdDJxTDZIZHp1RXk1NlE?oc=5"
+      },
+      {
+        "title": "박규리, 일주일 만에 2kg 감량·허리둘레 8cm 감소…중년 뱃살 타파 비법 공개 (지적인잡담) - Chosunbiz",
+        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNc2NTLW1sZTR1M2pDaGU5LVB4UTkwY3VHdU5RTDA4YjlPWnVwZVRpTzhnNEZhZXRfX2FaSnVQdy1LdW9uOV9zMzFOWEl4azUtX3phcTlqM1RuelhwT1Z2TGVpZ0F0VERZZmlsRkFlTFV2dDRxRW1jZk1XYTREanpCY3o2UzHSAZgBQVVfeXFMTko0SFBDT01ucmNXTUp0WHRaR1g4ZGxmTmFOSmJZQlFVMWdlOTVGMk1kcXZWQThLNW9mSmxzdVpuTmdLTVgzYTBVYUZJSkxpOFRJelI2TkhRa3lvUEpkQWU5eXpmUEJzZnJQVUh2RUdFWHBvTG5VWk9fZmhBZEduUEp4eERNUjVtOWxwOTE0MG1TbFh5eGVqeDc?oc=5"
+      },
+      {
+        "title": "[백운산 오늘의 운세] 2026년 12월 20일 - 한국일보",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9LcWV1Zk56M3NjclYtV1dpS3lmbmFVWGRYWWl1UUhDczdkVzBhNS1tNHRFbkEwOFR5LVFFcktOMkdFamRJQnFRMENka3FaS0hnRWlkWDhmcnhnMjUtdFM2aXdUYzNnY3QwM21kSHZ30gFzQVVfeXFMUENpdzg4RzBvVHFXQ2JuMU0zTjJvRHZDUGFEVzllVEFhVkdrQkt2QjlXY1B0SVdrb1cxN2wxdDJ1RHY4eVZUOWRTdi1jVU1qQW5fdzlab0VOa3I0RWNreEt3MVU1aTJlMUZHVWE1ZnpIQlJCVQ?oc=5"
+      },
+      {
+        "title": "‘사랑이 온다’ 40회 예고, 양대혁 눈물 고백·강성욱 석방 가능성 - 국제뉴스",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9aZHhXY1B2cGUwQU4xM0NpVHAzT2xwVmdTSEcwbGc1ZFR1Z2lxNm52SVVHNkI5aHFwM3N0R1Q3VnJ1QUhUTDd3el9HV3NROFBuLXl5ajVydXdydkQwRzR4SENRbl9uMzcxa281eG5R?oc=5"
+      }
+    ],
+    "스포츠": [
+      {
+        "title": "◇오늘의 경기(20일) - 연합뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBpbkw2RTd6Q3pPV054VDdwa1pKbU15eEsxa3ZJVHdrOEFuTFMzTzhjSGZCa2xEVTlVR2Y4ZnFtM25JT0czMmFNalQ5aUx6ZHlzbENpd01xV0c0QWPSAWBBVV95cUxPVXdFSVFfUWtmVXpmYmc1MjI5SnJhSXNVMUtsa0JMaTcyWU85dnVZaEZpRXQ2X1dwazRNamM0RlJUdWtHYzloVlJEUllITFl3WXY1MXRGQVNRZXVvZ2o3U1E?oc=5"
+      },
+      {
+        "title": "'4명 두 자릿수 득점' 현대캐피탈, KB손보 꺾고 1위 탈환 - SBS 뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1LQlBJajFTRjB1TWpuOG1PUVM0RWpNWHhBRVdncGdXT2J5UFQ4dkl6ZGFQbmljblR6NXI5LWN2VXVub3k5Y0lkSmxvb3BpaHZaZ3Rna0l1dFVsWHNaeHBudGduamFrTTI1WVE?oc=5"
+      },
+      {
+        "title": "'필리핀 괴물' 韓상륙! 'WKBL 최강 센터' 박지수도 초특급 경계 \"점프도 높고 슛도 갖춰→단점 찾기 힘들어\" [인천 현장] - 머니투데이",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ueWlUeER0Vm1QU0xvTnFieVIyQXJPZXV0QTA2dndNRWNPZjlfQkt3X3JhaUJzdmNGWUY5ejF0aml1aEYwaTd0Tk1lcHZTdEJlcDNkaU0yd2VUOGZiQmlfWnZsWmJLUURkbFHSAW9BVV95cUxQbkFQWnI5ekp6YTd3amNlNnM2aF9fbWFJdnFVUG80dHI4WGRweGplaU95azZCVjVVRkVqTTMtNlg0Yl9XejlLSGpySVphYjNSbUtCY1VlQ01SS2lnZU9OSVNGNWhqNlF5N1ZjY0VoYUU?oc=5"
+      },
+      {
+        "title": "’독일 축구 레전드’ 뭘러 “MLS 선수들, 성공 원한다면 더 분발해야“ - 연합뉴스TV",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBYMm1uSHFzTncwLTdrVjJlbV9UeWcycXNzSnVDUmMwVEtxWFNUdlZGN28tVDJwdF9GV1lkOFAzbTliSkJUWlRzQUpuMzRWbmlaaWRFVm9lSTZpQ054VE9WVHBzb3E5M28?oc=5"
+      },
+      {
+        "title": "'최악의 수비수가 황제로 돌아왔다!' 김민재, 11골 폭격기 완벽 삭제→공중볼 100%·돌파 허용 0회...獨 언론 \"승리의 보증수표\" - Chosunbiz",
+        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPTVBsN19JSksxWklFdnVqcmFLUkVnN1E1NUluakI2NXdFb3A1bFlzVWNSRlVqTExMdE5WVTl3NVczWjVtNk0wUjFxV095RjFDZlVSdWE1eXd2WUttZDRzYjhGbEZGdHI5VGkydi0wd2V6RFJHQ1h0aGFZMXNrb2pnZThjUdIBlwFBVV95cUxOMzFCWG5UMnJVMF9zVGw1cXFLdlpvQk16OHFWenNlSm5zcU1GcHZaVnZZR1VoSXJ3WDMzUnk0ZWl4dy10TmdfbXVsUW9vT2xzSktCb0hmd1h4bThWX0RJN1JnV3BfMjFGaVc2dkt1OUsxQVZZSUczd3Y0dUlNSlEyRUY3ZkVwa28wNHNfZXpQV3JNam5TRmIw?oc=5"
+      }
+    ],
+    "정치": [
+      {
+        "title": "\"핵잠 추진 동력 확보\"‥이 대통령 오늘 귀국길 - MBC 뉴스",
+        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1RdDdOWVp2akowSXk3cEFZNWFKT0VuS2pUYk1LWUdQQ1NTSGdPaGNoUy1DNTVrQzhxMlEtVWFVWFlSTXVYd21UdWFxbTlPMzAySWF1b296OXgxdS12MFJFaUdBYUdiV1ZZak9hemxzTVpwTE1vQTJWeUpXWdIBe0FVX3lxTE9adUhOSDV3cEtFeGlMN25QckhUVzVzVDhKUmgwTWtpRy1nSkE1ZUtseXlHT2Y3MVNSZkU2RXVxT0tRNW1IbjFtV3NGTXFWb3BVcDNOTXE3bU55OTFwRnBqZHNZbGJZTjg2elBveDBFa0p4RWFZZWg1RnplTQ?oc=5"
+      },
+      {
+        "title": "\"스탈린이나 할 법한 말\"...대통령 한마디에 정치권 발칵 [자막뉴스] - YTN",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB6QmlERk42R19NRTdJNUlONlRGMVVXc0pDYmhtb21BTGFmNE9qNTRsZ2RScDJtdXZtajVGN3NTby1seUJmaS1mY3JwVmxZT2o0ZVhyX1M4dlN5bTgtQmc?oc=5"
+      },
+      {
+        "title": "이 대통령 \"피스메이커 역할 뒷받침하겠다\" - 연합뉴스TV",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBob1YyRmF1UEgtM0RpUzdoeERoV1hkX1ZvZWpBeWpIWGQ5ZVlzZzBVd1RmeTBrQlk0ajdhZHhMeGhWRHZhLUVlRENjY0FZMUhKLWl3V1JvWnRjejkzU2JtZFpheUJhUzQ?oc=5"
+      },
+      {
+        "title": "이 대통령, 트럼프에 ‘황금빛 골프채’…멜라니아엔 봉황 비녀 - 한겨레",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBPR0gwWGUzbl9KV3FpSDBPWjBLXy1EWGJVTjZseVdLeWRrLUF4NHl1TFk0R2tCdVBpYWg5WHZucENTamtwYkM3b2lYd25iUmlqVkRaTVl1NHRpUEg3ZG5SNXJMeDFEaVJLVDFr?oc=5"
+      },
+      {
+        "title": "인물난 초래하는 여야의 윤리위 정치 [김관옥의 퍼스펙티브] - 주간조선",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9HbXdDbnRoUVNPcFpDQ2lOS3QwcXE3OE9ocjFvLTFRanFQT3VkakMtelhOckhMMExFeGNYUTBnSE9RbG56bS1wRk9ZYnNyblRjbDljSUd6bW9lWC1TdFp2aXUyUGZaYUQ1MXBR?oc=5"
+      }
+    ]
   }
 }
